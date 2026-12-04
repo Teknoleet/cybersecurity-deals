@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:24:02Z",
+  "updated_at": "2026-12-04T17:26:38Z",
   "http_cache": {
     "github-0x90n": {
       "url": "https://raw.githubusercontent.com/0x90n/Infosec-Black-Friday/master/README.md",
@@ -2962,8 +2962,8 @@
       "url": "https://raw.githubusercontent.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals/main/README.md",
       "adapter": "github_markdown",
       "adapter_version": 8,
-      "body_sha256": "021022398cc962782e0f46cbcac4df3edb616ef3baf20c561700b12c473ab5ff",
-      "etag": "W/\"ef1b2b3c44a2dee04f9f0775b7934e786798e856b7b172cba241a6cbf534e372\"",
+      "body_sha256": "9364328d639c80d04c157519c4ee188be9e5e91aa19546154520ab0c09a6ecb6",
+      "etag": "W/\"4e150d602172c55c2a179d96d43e4a93b3e22a6a6c6af12318b6f3149e613d88\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -6969,7 +6969,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "a8c8cca2283192c46f29156a8bd29155e29591f5c4e87fd5f269808943a3e1a3"
+      "validated_digest": "b05926a7ffa5aea1549947522e4d3d7e8507ca4aa6aded27461449b737ef184f"
     },
     "github-hysnsec": {
       "url": "https://raw.githubusercontent.com/hysnsec/InfoSec-Black-Friday-Cyber-Monday-Deals/main/README.md",
@@ -7078,9 +7078,9 @@
       "url": "https://www.appsecengineer.com/individuals/pricing",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "997bcd2347da902e4fa15d6d78f269bb16a671c3a271d096e08bb3b5d6751520",
+      "body_sha256": "894ee06cf011ef964890456d9c1479b1d152e7f38271631b0dd925ad1eb91ca8",
       "etag": null,
-      "last_modified": "Fri, 04 Dec 2026 08:23:49 GMT",
+      "last_modified": "Fri, 04 Dec 2026 16:35:40 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7228,15 +7228,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "6ea191be2d73813eea264e6b051ffe30f6ab7f970c495f888596577ead2c354d"
+      "validated_digest": "080bd785865e0f8220d14e181e36e98542f96eb66a72bbfa05b046a062f9aaff"
     },
     "practical-devsecops-2025": {
-      "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
+      "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2026/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "079f66d93fb9d87bb96194b11555d8a28d9ab21463fd233db22193d42a550598",
+      "body_sha256": "c04ac6718f38bf612da7ca441df66c446736388eb99d1effd4f546168fc8d538",
       "etag": null,
-      "last_modified": "Fri, 04 Dec 2026 05:49:13 GMT",
+      "last_modified": "Fri, 04 Dec 2026 10:49:38 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7244,9 +7244,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://trust.practical-devsecops.com/",
           "section": "Application Security Courses",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
-          "published_at": "2025-11-23T19:58:50+00:00",
-          "reason": "historical_campaign",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
+          "published_at": "2026-11-17T08:32:11+00:00",
+          "reason": "needs_official_2026_evidence",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7255,9 +7255,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://jobs.gohire.io/mNz5j0qA/",
           "section": "Application Security Courses",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
-          "published_at": "2025-11-23T19:58:50+00:00",
-          "reason": "historical_campaign",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
+          "published_at": "2026-11-17T08:32:11+00:00",
+          "reason": "needs_official_2026_evidence",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7266,9 +7266,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://careers.practical-devsecops.com/",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
-          "published_at": "2025-11-23T19:58:50+00:00",
-          "reason": "historical_campaign",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
+          "published_at": "2026-11-17T08:32:11+00:00",
+          "reason": "needs_official_2026_evidence",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7277,9 +7277,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://portal.practical-devsecops.training/pricing/",
           "section": "Resources",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
-          "published_at": "2025-11-23T19:58:50+00:00",
-          "reason": "historical_campaign",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
+          "published_at": "2026-11-17T08:32:11+00:00",
+          "reason": "needs_official_2026_evidence",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7288,9 +7288,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "http://careers.practical-devsecops.com/",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
-          "published_at": "2025-11-23T19:58:50+00:00",
-          "reason": "historical_campaign",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
+          "published_at": "2026-11-17T08:32:11+00:00",
+          "reason": "needs_official_2026_evidence",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7299,23 +7299,23 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://podcasts.apple.com/us/podcast/practical-devsecops/id1813726062",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
-          "published_at": "2025-11-23T19:58:50+00:00",
-          "reason": "historical_campaign",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
+          "published_at": "2026-11-17T08:32:11+00:00",
+          "reason": "needs_official_2026_evidence",
           "campaign_year": null,
           "automatic_publication": false
         }
       ],
-      "status": "historical",
-      "validated_digest": "018c655a8685a4b9be0ff59b59d2900879e6c289d183c4e1cc7fa219ab74c009"
+      "status": "discovery",
+      "validated_digest": "9182039f23641d8af212b15a4bb6857bd1d3189d6c2ebe7d9c4469b785d17259"
     },
     "practical-devsecops-2026": {
       "url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
       "adapter": "practical_devsecops",
       "adapter_version": 8,
-      "body_sha256": "d776947b3469c2d8a6bb30195ae5dd7dbc3b842071e2cc450e7fa2782132d55f",
+      "body_sha256": "65935fb6649d01ec2cab5d17e909e25a380f9d32c6f0aa1fd44a5972819f2558",
       "etag": null,
-      "last_modified": "Thu, 03 Dec 2026 21:57:49 GMT",
+      "last_modified": "Fri, 04 Dec 2026 10:19:03 GMT",
       "deals": [
         {
           "id": "22a670c1f241218608ab4875",
@@ -8156,56 +8156,6 @@
           "reference_price_basis": "vendor_advertised"
         },
         {
-          "id": "e8762b59edb9d482321d26a9",
-          "vendor": "Practical DevSecOps",
-          "product": "Certified DevSecOps Professional and Software Supply Chain Security Expert (CDP + CSSE)",
-          "description": "Certification bundle: Certified DevSecOps Professional and Software Supply Chain Security Expert (CDP + CSSE).",
-          "category": "certifications",
-          "topics": [
-            "cloud-devsecops",
-            "appsec"
-          ],
-          "campaign_type": "black_friday",
-          "campaign_year": 2026,
-          "eligibility_basis": "explicit_2026",
-          "eligibility_evidence": {
-            "campaign_text": "Best InfoSec Black Friday Deals 2026 Your customers want doorbusters. Attackers want your doors. Black Friday 2026 brings bot swarms, credential stuffing and cloned checkout pages, all aimed at your stack during its loudest week. Meanwhile, your unspent training budget quietly expires in January. Here’s the math nobody wants to do: one forgotten API endpoint plus one stale container image can turn record revenue into a breach headline. Practical DevSecOps turns that equation around. Across 11 hands-on certifications, your engineers learn to lock down APIs, containers, AI systems and supply chains by doing the work, in live labs, against real attacks. More than 12,500 security pros have already sharpened their skills there. Now it’s 15% off. Buy this week, start whenever you like, and let attackers find the doors already shut. CSA MONTH SALE · AI Security Course Certified AI Security Professional CSA MONTH SALE · Kubernetes Security Certified Cloud Native Security Expert CSA MONTH SALE · DevSecOps Course Certified DevSecOps Professional CSA MONTH SALE · AI Threat Modeling Certified Threat Modeling Professional CSA MONTH SALE · API Security Course Certified API Security Professional CSA MONTH SALE · Software Supply Chain Security Certified Software Supply Chain Security Expert CSA MONTH SALE · MCP Security Course Certified MCP Security Expert CSA MONTH SALE · Container Security Certified Container Security Expert CSA MONTH SALE · Security Certified Security Champion CSA MONTH S",
-            "official_corroboration": true,
-            "scope": "Certification bundle cards with their own advertised original and discount prices in the vendor 2026 article",
-            "checkout_tested": false
-          },
-          "source_id": "practical-devsecops-2026",
-          "source_url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
-          "discovery_urls": [],
-          "offer_url": "https://www.practical-devsecops.com/pre-signup/?course=cdp-csse",
-          "coupon": null,
-          "currency": null,
-          "currency_symbol": "$",
-          "sale_price": 1376.1,
-          "regular_price": 1698.0,
-          "discount_percent": 18.96,
-          "billing_period": null,
-          "conditions": [
-            "Certification bundle (CDP + CSSE); the vendor prices the included certifications together.",
-            "Vendor-published pre-signup link; checkout not tested.",
-            "Expiry is shown by the vendor only as a countdown; no end date is established. Tax/VAT and regional eligibility not established.",
-            "The vendor site currently labels the same discount \"CSA Month Sale\"; the 2026 Black Friday article lists these prices."
-          ],
-          "scope": [
-            "Certification bundle; regional eligibility unspecified"
-          ],
-          "starts_at": null,
-          "ends_at": null,
-          "expiry_label": null,
-          "verification_status": "vendor_published",
-          "last_offer_confirmed_at": null,
-          "first_seen_at": null,
-          "price_history": [],
-          "evidence_excerpt": "Certified DevSecOps Professional and Software Supply Chain Security Expert (CDP + CSSE): $1376.10 instead of $1698 (18.96% off) in \"Best InfoSec Black Friday Deals 2026\".",
-          "marketplace": false,
-          "reference_price_basis": "vendor_advertised"
-        },
-        {
           "id": "4937b31fa3bf003bc7674193",
           "vendor": "Practical DevSecOps",
           "product": "Threat Modeling Professional and API Security Professional (CTMP + CASP)",
@@ -8304,6 +8254,56 @@
           "reference_price_basis": "vendor_advertised"
         },
         {
+          "id": "e8762b59edb9d482321d26a9",
+          "vendor": "Practical DevSecOps",
+          "product": "Certified DevSecOps Professional and Software Supply Chain Security Expert (CDP + CSSE)",
+          "description": "Certification bundle: Certified DevSecOps Professional and Software Supply Chain Security Expert (CDP + CSSE).",
+          "category": "certifications",
+          "topics": [
+            "cloud-devsecops",
+            "appsec"
+          ],
+          "campaign_type": "black_friday",
+          "campaign_year": 2026,
+          "eligibility_basis": "explicit_2026",
+          "eligibility_evidence": {
+            "campaign_text": "Best InfoSec Black Friday Deals 2026 Your customers want doorbusters. Attackers want your doors. Black Friday 2026 brings bot swarms, credential stuffing and cloned checkout pages, all aimed at your stack during its loudest week. Meanwhile, your unspent training budget quietly expires in January. Here’s the math nobody wants to do: one forgotten API endpoint plus one stale container image can turn record revenue into a breach headline. Practical DevSecOps turns that equation around. Across 11 hands-on certifications, your engineers learn to lock down APIs, containers, AI systems and supply chains by doing the work, in live labs, against real attacks. More than 12,500 security pros have already sharpened their skills there. Now it’s 15% off. Buy this week, start whenever you like, and let attackers find the doors already shut. CSA MONTH SALE · AI Security Course Certified AI Security Professional CSA MONTH SALE · Kubernetes Security Certified Cloud Native Security Expert CSA MONTH SALE · DevSecOps Course Certified DevSecOps Professional CSA MONTH SALE · AI Threat Modeling Certified Threat Modeling Professional CSA MONTH SALE · API Security Course Certified API Security Professional CSA MONTH SALE · Software Supply Chain Security Certified Software Supply Chain Security Expert CSA MONTH SALE · MCP Security Course Certified MCP Security Expert CSA MONTH SALE · Container Security Certified Container Security Expert CSA MONTH SALE · Security Certified Security Champion CSA MONTH S",
+            "official_corroboration": true,
+            "scope": "Certification bundle cards with their own advertised original and discount prices in the vendor 2026 article",
+            "checkout_tested": false
+          },
+          "source_id": "practical-devsecops-2026",
+          "source_url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
+          "discovery_urls": [],
+          "offer_url": "https://www.practical-devsecops.com/pre-signup/?course=cdp-csse",
+          "coupon": null,
+          "currency": null,
+          "currency_symbol": "$",
+          "sale_price": 1376.1,
+          "regular_price": 1698.0,
+          "discount_percent": 18.96,
+          "billing_period": null,
+          "conditions": [
+            "Certification bundle (CDP + CSSE); the vendor prices the included certifications together.",
+            "Vendor-published pre-signup link; checkout not tested.",
+            "Expiry is shown by the vendor only as a countdown; no end date is established. Tax/VAT and regional eligibility not established.",
+            "The vendor site currently labels the same discount \"CSA Month Sale\"; the 2026 Black Friday article lists these prices."
+          ],
+          "scope": [
+            "Certification bundle; regional eligibility unspecified"
+          ],
+          "starts_at": null,
+          "ends_at": null,
+          "expiry_label": null,
+          "verification_status": "vendor_published",
+          "last_offer_confirmed_at": null,
+          "first_seen_at": null,
+          "price_history": [],
+          "evidence_excerpt": "Certified DevSecOps Professional and Software Supply Chain Security Expert (CDP + CSSE): $1376.10 instead of $1698 (18.96% off) in \"Best InfoSec Black Friday Deals 2026\".",
+          "marketplace": false,
+          "reference_price_basis": "vendor_advertised"
+        },
+        {
           "id": "93050942623b891317beb8ab",
           "vendor": "Practical DevSecOps",
           "product": "Container Security Expert and Cloud Native Security Expert and API Security Pro (CCSE + CCNSE + CASP)",
@@ -8380,13 +8380,13 @@
         }
       ],
       "status": "confirmed",
-      "validated_digest": "b4cb4b6efbc995084427eed350afa9594215b7f405f9eea7fbb3a52c844770b5"
+      "validated_digest": "741942007712f6273133d42275659744bbb36cc764c46b5991dc8d77454683de"
     },
     "bleepingcomputer-offers": {
       "url": "https://www.bleepingcomputer.com/offer/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "b834fa7f5a30fa9cff14a0ec1ec8d8346a4ac3dfad60631fbeeca9962639fe9a",
+      "body_sha256": "6f8b984575cb75e06b54cdd832bb462fd212a4dd62e7394265dbb58bde70bf06",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8460,7 +8460,7 @@
         {
           "source_id": "bleepingcomputer-offers",
           "discovery_url": "https://www.bleepingcomputer.com/offer/",
-          "offer_url": "https://www.wiz.io/lp/secure-software-delivery-toolkit?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q2_INB_FORM_Secure-Software-Delivery-Toolkit&sfcid=701Vh00000eljlwIAA&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=Secure-Dev-Bundle",
+          "offer_url": "https://www.wiz.io/lp/the-ctos-guide-to-ai-coding-agents?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q4_INB_FORM_CTO-Guide-to-AI-Coding-Agents&sfcid=701Vh00000mPoZ4IAK&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=CTO-Guide-AI-Agents",
           "section": "",
           "page_heading": "All Offers",
           "published_at": null,
@@ -8492,7 +8492,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "584a68293d7b54dae8b177fdcad76e08e6e08563a3bf2d9e0032af09e2ee8170"
+      "validated_digest": "48e282a5e474f4ee3094fd3ec771c732425aa1dd3e8cedad21e61879949d7ec6"
     },
     "ciphers-security-tracker": {
       "url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
@@ -8940,7 +8940,7 @@
       "url": "https://www.sans.org/specials/north-america",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "732654a2ce23d73c0cfc0105a500af50eb8d4d60486026c52bff984307f8a372",
+      "body_sha256": "796d5f7dc0d04e9d544d8b5a28e84219d6018019722ccfa47a7d76e02165b10f",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8980,14 +8980,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "cbb47f49143a616b6665418233459eae2cd427c951e83cc20288bc5667c612d1"
+      "validated_digest": "841aeb988a830badcdcf1c174aecb8559a596f4735ca11bd5394c4936ec37c08"
     },
     "stacksocial": {
       "url": "https://www.stacksocial.com",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "b2d3fb4481bb8ed80627de2c674adb6582f183007c917ccc338a88ee524bc09f",
-      "etag": "W/\"b2d3fb4481bb8ed80627de2c674adb65\"",
+      "body_sha256": "b92dd057d24a5561de5958a2db9a01a769912e6848d55b29aea77823ef6b694e",
+      "etag": "W/\"b92dd057d24a5561de5958a2db9a01a7\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -9070,15 +9070,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "368b44ce82eb396df335ec5ae223f043285ca89b12da79b703d1b46cc7af9ec0"
+      "validated_digest": "89fdba2828cf68581f86591bf3f3b16bfc6cbb399e10e833a1355ea6bc54da3f"
     },
     "proton-black-friday": {
       "url": "https://proton.me/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "ec13a2b241cff518ae20ec52f0e5afba7379ae4563d3ce0d62a4ec1110436c80",
-      "etag": "\"9add-661bc7900c8f0\"",
-      "last_modified": "Thu, 03 Dec 2026 15:32:52 GMT",
+      "body_sha256": "38d6643b08d0dd36d1bc2ca80522879919988d429a52305c7bc124178a467786",
+      "etag": "\"9ae0-661d0a1b1672a\"",
+      "last_modified": "Fri, 04 Dec 2026 15:35:54 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9281,15 +9281,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "746af99900d1f28fe0ab688b33f46d3ec0044e89e05c467023b1d5014809d794"
+      "validated_digest": "f5f6f836f5deada84211d56797f017631ae482f712713b09cdb01aaf556f0219"
     },
     "protonvpn-black-friday": {
       "url": "https://protonvpn.com/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "773377ef8abc434a979093fc6ac9c8a2c14150a6e0d646b456e5da370a904d33",
-      "etag": "\"84e0-661ca18cb2aa7\"",
-      "last_modified": "Fri, 04 Dec 2026 07:48:07 GMT",
+      "body_sha256": "951b4c3a9baa7def7cccf63033bf7ee03461167a090ace82d0ababef2379e5a7",
+      "etag": "\"84e5-661d0a20cb35a\"",
+      "last_modified": "Fri, 04 Dec 2026 15:36:00 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9382,14 +9382,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "376d76d7f6296d0157803d8341ab44f640a4683c769ca2ef38af23a962f7355a"
+      "validated_digest": "8ef11a7432a96217ecd9b8f25d2e02b2e30d0fe4f90953d614091e49297dcfda"
     },
     "hak5-hacked-november": {
       "url": "https://shop.hak5.org/pages/hacked-november",
       "adapter": "hak5",
       "adapter_version": 8,
-      "body_sha256": "ad86241c55f1e70aaff4637dfa3f8a11654a65311f187c49f44ebf593c0e9566",
-      "etag": "W/\"sfr:computation:v2:08a9633426b4740559f5ed001da422810165f13058255265b70ba0d5e04f7e8c:62b1a0a3e6f38515e1ba729bee211379\"",
+      "body_sha256": "f6d8ec798930d660920b9f2fc600732b746040836e29fbaab450257a062ac5e8",
+      "etag": "W/\"sfr:computation:v2:842fdd36b29f4d58d89c91daec288321764602d46f6ba97c0941e74f20216443:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null,
       "deals": [
         {
@@ -9628,15 +9628,15 @@
         }
       ],
       "status": "confirmed",
-      "validated_digest": "1a28473da59c33f4a9533cc39c499038e3056f5a33dad3bb51706ec960bb7f31"
+      "validated_digest": "76e52e1ba6562e3ac0bbf8ee4634de2ea55702568dff6aa43f5c170552513d82"
     },
     "offsec-learn-one": {
       "url": "https://www.offsec.com/products/learn-one/",
       "adapter": "html_discovery",
       "adapter_version": 8,
       "body_sha256": "9e096f3da7679c1ef3a3d80c2756fad0210eddec2776a978da4630329eb1a7c0",
-      "etag": "\"171c3-661be6e199ff5-gzip\"",
-      "last_modified": "Thu, 03 Dec 2026 17:52:59 GMT",
+      "etag": "\"171c3-661cee794505c-gzip\"",
+      "last_modified": "Fri, 04 Dec 2026 13:32:16 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9823,7 +9823,7 @@
       "url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "eff791afdb4dd5648bd09f42ccb5941dbfd3276a86b86cbdad6f16d695e8cb8e",
+      "body_sha256": "442f9ddb0a3372c8a294de548a3b4c5a23fa5ea55e1be82e833c603c83cdcdf0",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -9852,40 +9852,10 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "ac939f0f9ab760115294dc88509fc72dfcc4459dca309d4239da06968ecaf536"
+      "validated_digest": "ab535ed9eba0a6879b419dab9d5219e5362995d9221d4c5d6b8c0a2e06655559"
     }
   },
   "candidates": [
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://framegloss.app/?deal=blackfriday&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🎬 Video, Audio & Podcasting",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://fluidcastapp.com/event?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🎬 Video, Audio & Podcasting",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://ontrk.app/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🎬 Video, Audio & Podcasting",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
     {
       "source_id": "github-twf-nikhila",
       "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
@@ -17922,6 +17892,37 @@
       "product": "O.MG Plug",
       "reason": "variant_price_range_needs_review",
       "evidence_excerpt": "O.MG Plug from $85"
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://cutfac.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "🎬 Video, Audio & Podcasting",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://buy.polar.sh/polar_cl_DCl65fjz77iirFmV46uiC4ad5ffs62aJNUFM327F9zH?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "🎬 Video, Audio & Podcasting",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "bleepingcomputer-offers",
+      "discovery_url": "https://www.bleepingcomputer.com/offer/",
+      "offer_url": "https://www.wiz.io/lp/the-ctos-guide-to-ai-coding-agents?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q4_INB_FORM_CTO-Guide-to-AI-Coding-Agents&sfcid=701Vh00000mPoZ4IAK&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=CTO-Guide-AI-Agents",
+      "section": "",
+      "page_heading": "All Offers",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
     }
   ],
   "reviewed_evidence": [
