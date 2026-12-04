@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T13:21:20Z",
+  "updated_at": "2026-12-04T08:24:02Z",
   "http_cache": {
     "github-0x90n": {
       "url": "https://raw.githubusercontent.com/0x90n/Infosec-Black-Friday/master/README.md",
@@ -2962,8 +2962,8 @@
       "url": "https://raw.githubusercontent.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals/main/README.md",
       "adapter": "github_markdown",
       "adapter_version": 8,
-      "body_sha256": "fa1b6111d356936bdf7a25d4e51dc2c2d41f75fc24b8052107e8031ccaba14d3",
-      "etag": "W/\"3d58b0bb7fcb8a72b57ab4724d7c9e2e3b5c0f044f76cb93bb1db748857f8bc9\"",
+      "body_sha256": "021022398cc962782e0f46cbcac4df3edb616ef3baf20c561700b12c473ab5ff",
+      "etag": "W/\"ef1b2b3c44a2dee04f9f0775b7934e786798e856b7b172cba241a6cbf534e372\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -6969,7 +6969,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "110a85c2371785c14923a3b88f0b4d9aae709b7eef4fa16ea9ee44911efd1c56"
+      "validated_digest": "a8c8cca2283192c46f29156a8bd29155e29591f5c4e87fd5f269808943a3e1a3"
     },
     "github-hysnsec": {
       "url": "https://raw.githubusercontent.com/hysnsec/InfoSec-Black-Friday-Cyber-Monday-Deals/main/README.md",
@@ -7078,9 +7078,9 @@
       "url": "https://www.appsecengineer.com/individuals/pricing",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "9dda8ebb8d08a0f2414068f2f1c041a8e686fb0d5f6e2f6cfc2255f95a3ebe93",
+      "body_sha256": "997bcd2347da902e4fa15d6d78f269bb16a671c3a271d096e08bb3b5d6751520",
       "etag": null,
-      "last_modified": "Thu, 03 Dec 2026 13:21:08 GMT",
+      "last_modified": "Fri, 04 Dec 2026 08:23:49 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7228,15 +7228,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "b58a5ca488fe97ea8856440c84db82f1ab6fb294767297d92961adebbb4711d4"
+      "validated_digest": "6ea191be2d73813eea264e6b051ffe30f6ab7f970c495f888596577ead2c354d"
     },
     "practical-devsecops-2025": {
-      "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2026/",
+      "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "e77770528c36a799bf4af5d25e36cd368b34b9088c8edfb26042e8de6a2ae9f3",
+      "body_sha256": "079f66d93fb9d87bb96194b11555d8a28d9ab21463fd233db22193d42a550598",
       "etag": null,
-      "last_modified": "Thu, 03 Dec 2026 11:48:13 GMT",
+      "last_modified": "Fri, 04 Dec 2026 05:49:13 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7244,9 +7244,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://trust.practical-devsecops.com/",
           "section": "Application Security Courses",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7255,9 +7255,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://jobs.gohire.io/mNz5j0qA/",
           "section": "Application Security Courses",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7266,9 +7266,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://careers.practical-devsecops.com/",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7277,9 +7277,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://portal.practical-devsecops.training/pricing/",
           "section": "Resources",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7288,9 +7288,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "http://careers.practical-devsecops.com/",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7299,23 +7299,23 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://podcasts.apple.com/us/podcast/practical-devsecops/id1813726062",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         }
       ],
-      "status": "discovery",
-      "validated_digest": "2baa84a9f61991f927be5b6e3970652241b16f5dd5562fc041d9e82662d41399"
+      "status": "historical",
+      "validated_digest": "018c655a8685a4b9be0ff59b59d2900879e6c289d183c4e1cc7fa219ab74c009"
     },
     "practical-devsecops-2026": {
       "url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
       "adapter": "practical_devsecops",
       "adapter_version": 8,
-      "body_sha256": "9580e0e697cd34354bf697e70a9a533226ba6cd5755bade55df570a13bee276e",
+      "body_sha256": "d776947b3469c2d8a6bb30195ae5dd7dbc3b842071e2cc450e7fa2782132d55f",
       "etag": null,
-      "last_modified": "Thu, 03 Dec 2026 11:00:09 GMT",
+      "last_modified": "Thu, 03 Dec 2026 21:57:49 GMT",
       "deals": [
         {
           "id": "22a670c1f241218608ab4875",
@@ -8380,13 +8380,13 @@
         }
       ],
       "status": "confirmed",
-      "validated_digest": "f5dd054a69c1cc71b576f1d09715bee2f3a75cdc2fc91cef3d89901ac10ed8c7"
+      "validated_digest": "b4cb4b6efbc995084427eed350afa9594215b7f405f9eea7fbb3a52c844770b5"
     },
     "bleepingcomputer-offers": {
       "url": "https://www.bleepingcomputer.com/offer/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "c9a1729c4b373749d562e10c6abf458b49f7b5cd9dbbac3832140f46e8e76346",
+      "body_sha256": "b834fa7f5a30fa9cff14a0ec1ec8d8346a4ac3dfad60631fbeeca9962639fe9a",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8460,7 +8460,7 @@
         {
           "source_id": "bleepingcomputer-offers",
           "discovery_url": "https://www.bleepingcomputer.com/offer/",
-          "offer_url": "https://www.wiz.io/lp/incident-response-starter-pack?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q2_INB_FORM_Incident-Response-Starter-Pack&sfcid=701Vh00000eloAWIAY&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=Incident-Response-Bundle",
+          "offer_url": "https://www.wiz.io/lp/secure-software-delivery-toolkit?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q2_INB_FORM_Secure-Software-Delivery-Toolkit&sfcid=701Vh00000eljlwIAA&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=Secure-Dev-Bundle",
           "section": "",
           "page_heading": "All Offers",
           "published_at": null,
@@ -8492,13 +8492,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "ac5e2c723af4d23be11b12e53f07efe7f50ae2da72077d3e648ca7370a5cb3d9"
+      "validated_digest": "584a68293d7b54dae8b177fdcad76e08e6e08563a3bf2d9e0032af09e2ee8170"
     },
     "ciphers-security-tracker": {
       "url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "9ec507992b98eb35e77d137091a35be6d5ed743198fa7416ca89c34fc7f2f8af",
+      "body_sha256": "175195539e09dba49676adfa009e3e1515c80026f67b78560634fb6f9318b354",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8934,13 +8934,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "a77ceb4e19ce59e8581911f09741e4971fa8366ba8b3a9657aeb59547a26a9c1"
+      "validated_digest": "57646a977572c44b6d14df1ac85b750550bb548fc4781538a024f61c67c2a069"
     },
     "sans-specials-na": {
       "url": "https://www.sans.org/specials/north-america",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "4459428545d6066a8925cdd2f77fc531d38395323173fe81ac762f69decae758",
+      "body_sha256": "732654a2ce23d73c0cfc0105a500af50eb8d4d60486026c52bff984307f8a372",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8980,14 +8980,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "596ca278ea206df39ea4c811b5ac0a432f2ded9199bfe7cf26701090ba337c1d"
+      "validated_digest": "cbb47f49143a616b6665418233459eae2cd427c951e83cc20288bc5667c612d1"
     },
     "stacksocial": {
       "url": "https://www.stacksocial.com",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "64d8e1f30d5c7cdeebec902f7979fa1fc789fe877089672a64799e348eeb8f6e",
-      "etag": "W/\"64d8e1f30d5c7cdeebec902f7979fa1f\"",
+      "body_sha256": "b2d3fb4481bb8ed80627de2c674adb6582f183007c917ccc338a88ee524bc09f",
+      "etag": "W/\"b2d3fb4481bb8ed80627de2c674adb65\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -9070,15 +9070,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "0c033b91f129c26e8b83007585257cdfef56bf0274dd57c5e37535c5675ae75a"
+      "validated_digest": "368b44ce82eb396df335ec5ae223f043285ca89b12da79b703d1b46cc7af9ec0"
     },
     "proton-black-friday": {
       "url": "https://proton.me/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "4cf1bf18c458c2dc0c2745fb0345ee3a134bd28c59cd280c79f13959eba2cc53",
-      "etag": "\"9ae2-661b97356abf1\"",
-      "last_modified": "Thu, 03 Dec 2026 11:56:32 GMT",
+      "body_sha256": "ec13a2b241cff518ae20ec52f0e5afba7379ae4563d3ce0d62a4ec1110436c80",
+      "etag": "\"9add-661bc7900c8f0\"",
+      "last_modified": "Thu, 03 Dec 2026 15:32:52 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9281,15 +9281,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "f35447898fc27f167d638c8ac4413a36668e9a7de2e244c8b2700e36af2da48e"
+      "validated_digest": "746af99900d1f28fe0ab688b33f46d3ec0044e89e05c467023b1d5014809d794"
     },
     "protonvpn-black-friday": {
       "url": "https://protonvpn.com/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "6a35a2dac7c1975bb130bbb1c9bfaaed5b8400ec3a315db53896522910ae3872",
-      "etag": "\"84e4-661b93c8a9e5a\"",
-      "last_modified": "Thu, 03 Dec 2026 11:41:12 GMT",
+      "body_sha256": "773377ef8abc434a979093fc6ac9c8a2c14150a6e0d646b456e5da370a904d33",
+      "etag": "\"84e0-661ca18cb2aa7\"",
+      "last_modified": "Fri, 04 Dec 2026 07:48:07 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9382,14 +9382,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "1d5ef6f4a2a362fdd69a187f21f43cd0dbfd85876a5f36d395b7ccf91aaebeb3"
+      "validated_digest": "376d76d7f6296d0157803d8341ab44f640a4683c769ca2ef38af23a962f7355a"
     },
     "hak5-hacked-november": {
       "url": "https://shop.hak5.org/pages/hacked-november",
       "adapter": "hak5",
       "adapter_version": 8,
-      "body_sha256": "ce0b9644c1d2aa9189578082e87edb97c757dd90a282400d7e913cdf6d65f0e8",
-      "etag": "W/\"sfr:computation:v2:59f845d4966cb0271457f024d1cf7753456a3e0fa9b2f0ab04046a346cd00887:62b1a0a3e6f38515e1ba729bee211379\"",
+      "body_sha256": "ad86241c55f1e70aaff4637dfa3f8a11654a65311f187c49f44ebf593c0e9566",
+      "etag": "W/\"sfr:computation:v2:08a9633426b4740559f5ed001da422810165f13058255265b70ba0d5e04f7e8c:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null,
       "deals": [
         {
@@ -9628,15 +9628,15 @@
         }
       ],
       "status": "confirmed",
-      "validated_digest": "91764c6f64421f5539fe0149fcedcf3b217f31d0c95dc8368640b5bd22c9e9ee"
+      "validated_digest": "1a28473da59c33f4a9533cc39c499038e3056f5a33dad3bb51706ec960bb7f31"
     },
     "offsec-learn-one": {
       "url": "https://www.offsec.com/products/learn-one/",
       "adapter": "html_discovery",
       "adapter_version": 8,
       "body_sha256": "9e096f3da7679c1ef3a3d80c2756fad0210eddec2776a978da4630329eb1a7c0",
-      "etag": "\"171c3-661ac684aeacd-gzip\"",
-      "last_modified": "Wed, 02 Dec 2026 20:22:52 GMT",
+      "etag": "\"171c3-661be6e199ff5-gzip\"",
+      "last_modified": "Thu, 03 Dec 2026 17:52:59 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9823,7 +9823,7 @@
       "url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "442f9ddb0a3372c8a294de548a3b4c5a23fa5ea55e1be82e833c603c83cdcdf0",
+      "body_sha256": "eff791afdb4dd5648bd09f42ccb5941dbfd3276a86b86cbdad6f16d695e8cb8e",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -9852,30 +9852,10 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "ab535ed9eba0a6879b419dab9d5219e5362995d9221d4c5d6b8c0a2e06655559"
+      "validated_digest": "ac939f0f9ab760115294dc88509fc72dfcc4459dca309d4239da06968ecaf536"
     }
   },
   "candidates": [
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://cutfac.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🎬 Video, Audio & Podcasting",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://buy.polar.sh/polar_cl_DCl65fjz77iirFmV46uiC4ad5ffs62aJNUFM327F9zH?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🎬 Video, Audio & Podcasting",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
     {
       "source_id": "github-twf-nikhila",
       "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
@@ -17926,6 +17906,22 @@
       "product": "O.MG Gift Pack",
       "reason": "variant_price_range_needs_review",
       "evidence_excerpt": "🎁 O.MG Gift Pack from $215 $245"
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://seedeo.ai/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "🎬 Video, Audio & Podcasting",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "hak5-hacked-november",
+      "product": "O.MG Plug",
+      "reason": "variant_price_range_needs_review",
+      "evidence_excerpt": "O.MG Plug from $85"
     }
   ],
   "reviewed_evidence": [
