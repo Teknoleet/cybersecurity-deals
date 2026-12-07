@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T21:30:01Z",
+  "updated_at": "2026-12-07T02:53:56Z",
   "http_cache": {
     "github-0x90n": {
       "url": "https://raw.githubusercontent.com/0x90n/Infosec-Black-Friday/master/README.md",
@@ -7078,9 +7078,9 @@
       "url": "https://www.appsecengineer.com/individuals/pricing",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "4c9b58cbf0ba23b4bc3b5e9bcb47ab45df30e77f9ef7d97a8021a0b069ef5064",
+      "body_sha256": "250d104d8326b838b5d320b6e1e4c87538aaf4aaba7c1a9e7ae0db49ca003a4d",
       "etag": null,
-      "last_modified": "Sun, 06 Dec 2026 13:26:16 GMT",
+      "last_modified": "Sun, 06 Dec 2026 15:11:36 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7228,15 +7228,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "94231f389c24b8ebd6667b68d652f1472f0427a9bd5fba9f557b5f7960f7a80a"
+      "validated_digest": "e55ed3834e45eee0be983fbd852c5b985b76a44295bf41ed591eb09fb1938bb4"
     },
     "practical-devsecops-2025": {
-      "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2026/",
+      "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "0c5b8bf65cf0a7dc167e46244955ea9a267b2572b56f975811668224cf2a37a1",
+      "body_sha256": "1db8b5d80739de1300ffa2a968a8e4c168e918abae9a11ea7b78651d13bacb89",
       "etag": null,
-      "last_modified": "Sun, 06 Dec 2026 18:31:20 GMT",
+      "last_modified": "Mon, 07 Dec 2026 01:43:00 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7244,9 +7244,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://trust.practical-devsecops.com/",
           "section": "Application Security Courses",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7255,9 +7255,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://jobs.gohire.io/mNz5j0qA/",
           "section": "Application Security Courses",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7266,9 +7266,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://careers.practical-devsecops.com/",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7277,9 +7277,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://portal.practical-devsecops.training/pricing/",
           "section": "Resources",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7288,9 +7288,9 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "http://careers.practical-devsecops.com/",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         },
@@ -7299,15 +7299,15 @@
           "discovery_url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2025/",
           "offer_url": "https://podcasts.apple.com/us/podcast/practical-devsecops/id1813726062",
           "section": "Company",
-          "page_heading": "Black Friday Cybersecurity Certification Deals 2026",
-          "published_at": "2026-11-17T08:32:11+00:00",
-          "reason": "needs_official_2026_evidence",
+          "page_heading": "Black Friday Cybersecurity Certification Deals 2025 – Practical DevSecOps",
+          "published_at": "2025-11-23T19:58:50+00:00",
+          "reason": "historical_campaign",
           "campaign_year": null,
           "automatic_publication": false
         }
       ],
-      "status": "discovery",
-      "validated_digest": "a40cb7ed65ea711b46c7309a7f1dd6b1989c287d901fcd93e13df0233661bd03"
+      "status": "historical",
+      "validated_digest": "7be61281b51f76923305dcea2f73929f3d6e31a082f9b614b537d33863500625"
     },
     "practical-devsecops-2026": {
       "url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
@@ -8386,7 +8386,7 @@
       "url": "https://www.bleepingcomputer.com/offer/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "88dea77f79f190401e03ba5a8e76cc11151d888bf007b0e1de372c6f5ef26b35",
+      "body_sha256": "e10716ca9613b5b0f3235d3d315a1f18246400c09d0f4cc13a1e995e3c08b0bd",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8492,13 +8492,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "cba649b75f60d14f0235797f292a011ffa28c50aa3a4b20b8fde73ff8ba583ca"
+      "validated_digest": "e8d341d1cfac8b197434991f8095e89599bdf657d8ceed5dda0dd41ac513f0aa"
     },
     "ciphers-security-tracker": {
       "url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "f2bafcefdcd0a3f9f9e7e59293e49e23ba5f5f0cc73a82901f945fd8eae960c8",
+      "body_sha256": "62c692c8cfb8bcb5245b077e7a10b3d39f37d09ea0f86868d0df058593d8af99",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8934,13 +8934,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "dace02ad92a413f249b01a768b28b7d4be9c3571abad31d73bf62cafbe8a35a7"
+      "validated_digest": "297dc22f5fe5e9c7cba3477d03c5475380b7040e984fe96b4d6eb44fa10bc799"
     },
     "sans-specials-na": {
       "url": "https://www.sans.org/specials/north-america",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "10f8733975017e84ea67e8501224e0b158792bdf3817d2bd34d3c26678bc8f59",
+      "body_sha256": "a632b30dc17653558c56d2886e13d820a26921ee6858d11f27b738b2a81f11c7",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8980,14 +8980,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "c09410b1a3bd71c171ee8058e40fbca9acd1e2251097f931b170a81cf92de32a"
+      "validated_digest": "17f1f2d4175ff9c2c71090b0cc3c3352e8a3f01b7a279d53af6adc769c3d2141"
     },
     "stacksocial": {
       "url": "https://www.stacksocial.com",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "18068491b59ff6fd202aa4a92c2437260a3d5f007018b04293c4446df8cbfd38",
-      "etag": "W/\"18068491b59ff6fd202aa4a92c243726\"",
+      "body_sha256": "2ca77f97b035795c17d9daf06fa6e3391d82ffa42868261ed0265c9b39377ef3",
+      "etag": "W/\"2ca77f97b035795c17d9daf06fa6e339\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -9070,15 +9070,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "7db437d63170f0d34462dbbeb2c3a7460b1224bb2981603b3d9d47f17ffd2b91"
+      "validated_digest": "44573e582efd518420dcfdd081788ea8c7979c155fa86fe510ca0d16d463de82"
     },
     "proton-black-friday": {
       "url": "https://proton.me/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
       "body_sha256": "38d6643b08d0dd36d1bc2ca80522879919988d429a52305c7bc124178a467786",
-      "etag": "\"9ae0-661d0a293b9fb\"",
-      "last_modified": "Fri, 04 Dec 2026 15:36:08 GMT",
+      "etag": "\"9ae0-661d0a1b1672a\"",
+      "last_modified": "Fri, 04 Dec 2026 15:35:54 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9288,8 +9288,8 @@
       "adapter": "html_discovery",
       "adapter_version": 8,
       "body_sha256": "951b4c3a9baa7def7cccf63033bf7ee03461167a090ace82d0ababef2379e5a7",
-      "etag": "\"84e5-661d0a245738c\"",
-      "last_modified": "Fri, 04 Dec 2026 15:36:03 GMT",
+      "etag": "\"84e5-661d0a2ca69bc\"",
+      "last_modified": "Fri, 04 Dec 2026 15:36:12 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9388,8 +9388,8 @@
       "url": "https://shop.hak5.org/pages/hacked-november",
       "adapter": "hak5",
       "adapter_version": 8,
-      "body_sha256": "38629e0ae8ac3c53ab9587f4a4d3909f1c872527518df4626bb47577d4694002",
-      "etag": "W/\"sfr:computation:v2:384b947a82d047cd78e97c0b645583a7b8bf6f9a02fceaafb3c1bb471b0461e0:c333cd1c7b8d502bc3a9c8f642765bb0\"",
+      "body_sha256": "c060995f5fe6ec6c294dab19265591cf4527a2f88a60535e6dc09bf178c555c2",
+      "etag": "W/\"sfr:computation:v2:bd3164111559c1b179dfa0a82b549f5373d3c1a49ab6682622bdcafda7848061:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null,
       "deals": [
         {
@@ -9628,7 +9628,7 @@
         }
       ],
       "status": "confirmed",
-      "validated_digest": "bdce1408fc08e342449d7992fe914432a807093284319ca2ed477e317b057f86"
+      "validated_digest": "413afbb24f89d959e58874434d18200dbf15ccce8fd44ffb4aea4e3c7dbace9c"
     },
     "offsec-learn-one": {
       "url": "https://www.offsec.com/products/learn-one/",
@@ -9823,7 +9823,7 @@
       "url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "b9290127e22499e8021162659123cbb2651e8d770b95ef5a460d271ebec175c7",
+      "body_sha256": "68fa21bb293b8bc725f74e734139edc922eb45e1f225f266e3e1df44c6a5a96e",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -9852,7 +9852,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "d514baf5903904ff90fca9b8b30edf536e06758e42f6446670463e7ef1db87c3"
+      "validated_digest": "810b1e572b8364c1dc1e79e503bc195da7df573446c6332caba6c5c0124b2439"
     }
   },
   "candidates": [
