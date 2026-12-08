@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T13:17:34Z",
+  "updated_at": "2026-12-08T03:11:34Z",
   "http_cache": {
     "github-0x90n": {
       "url": "https://raw.githubusercontent.com/0x90n/Infosec-Black-Friday/master/README.md",
@@ -2962,8 +2962,8 @@
       "url": "https://raw.githubusercontent.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals/main/README.md",
       "adapter": "github_markdown",
       "adapter_version": 8,
-      "body_sha256": "3a5370daebfcf1ed641902f98589d29514bf41aa5bd4588410d43cd7bbe68470",
-      "etag": "W/\"493e3bc0b86a6944c1f7b962e8adf3f537a2ab724d51e46ef70b6e9021c1af3b\"",
+      "body_sha256": "c916acf79d116b5f5a00905b8fb3fa129a0e0e448595ff0da1479706361619d8",
+      "etag": "W/\"d673564e6f5d34e5609eec42506635d1037251d70cdf3886e2d709b8988470f8\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -6969,7 +6969,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "6ecf1ef903fdffce52e44d15f9b98e8b6b608c8604ef42a9458ac1965de61f9e"
+      "validated_digest": "e9272366ed1830c195887aeeb6070e28b2a80d49c5ecdf1e301ad37aa5c313d1"
     },
     "github-hysnsec": {
       "url": "https://raw.githubusercontent.com/hysnsec/InfoSec-Black-Friday-Cyber-Monday-Deals/main/README.md",
@@ -7234,9 +7234,9 @@
       "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2026/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "854a3e074751189ef050dbbf807b40e76f4eff47593b9c88d6b6333ec11a2e04",
+      "body_sha256": "274065292e994886c8ec041841683dca2f5fd8f7df38cf8b162dc8c5506257b6",
       "etag": null,
-      "last_modified": "Mon, 07 Dec 2026 13:11:48 GMT",
+      "last_modified": "Mon, 07 Dec 2026 16:59:45 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7307,15 +7307,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "fb51ace422b87b893f3712e058c4f900a9ab182fdca314f505db84b03c640341"
+      "validated_digest": "765355e1d825c0ae460f814843136644597fb551abf7b9d3e146e869d8d6ec39"
     },
     "practical-devsecops-2026": {
       "url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
       "adapter": "practical_devsecops",
       "adapter_version": 8,
-      "body_sha256": "95cc8812e61af814a37d50b9d42ef7f5229bc6ceeeff18fc01d0eb2b23cede76",
+      "body_sha256": "8798f90f93d6f06de886e095d752e2b9ed29c7883d5bbc00ce5bab94e9ba0451",
       "etag": null,
-      "last_modified": "Mon, 07 Dec 2026 07:44:54 GMT",
+      "last_modified": "Mon, 07 Dec 2026 17:53:43 GMT",
       "deals": [
         {
           "id": "22a670c1f241218608ab4875",
@@ -8380,13 +8380,13 @@
         }
       ],
       "status": "confirmed",
-      "validated_digest": "83881a8d834ea5c09ba26f207231d11102c7a89b1c1eb16568c4d5d0b8db87cb"
+      "validated_digest": "2f74fb899f86490e0020ad36e7834e944d65443a0121bf521a4d7d22e6590487"
     },
     "bleepingcomputer-offers": {
       "url": "https://www.bleepingcomputer.com/offer/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "31012dd71c54a95b207004a2283634f1bac5d539ea9a2537226cb75124739c7a",
+      "body_sha256": "3f9c24683afdb5048fe63df84e65fc8729aa572b671f10fd585fdadb69e3f248",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8492,13 +8492,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "ebdcd4acb636113c9c7e4f8c884a85071fcefcbbff6f3b62e9252eb8208b9195"
+      "validated_digest": "cf05ffe1e20e6d1e26c20d525a6261b4e4b7c33902fdf4a323d3ffe4bc66d4de"
     },
     "ciphers-security-tracker": {
       "url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "45ac2599228a18a9d83cd24f149b55519b73a8afd4e4fc643529947856ea2170",
+      "body_sha256": "cc48b8e7fe20ee9a40646b310726d7dcd20e1ce40674d6ba57e95d6f879319fd",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8934,13 +8934,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "2f49328317206514684227daca35b3536d2978fc29ad67912fb92437ae26b221"
+      "validated_digest": "a9e33c0b31e69cb4a00131736c4164516d5d42559c478f57dfa80178efd711df"
     },
     "sans-specials-na": {
       "url": "https://www.sans.org/specials/north-america",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "a09872b3aeed04758366c4b64471acd76e1769b9da179d8775418915409aa496",
+      "body_sha256": "85fc5b0fa5e5ed735f9a63e421065ec452568a78da500363e09ebbb5dd90c0f7",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8980,7 +8980,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "91a6216c070ad85c732ee300afaebc3cf5a4fc39550579bfe08ed393b5bc788b"
+      "validated_digest": "a125f92161c7268eb2909915fc8c190d5ed7d0b5952ed0924872d7ec66afd152"
     },
     "stacksocial": {
       "url": "https://www.stacksocial.com",
@@ -9076,9 +9076,9 @@
       "url": "https://proton.me/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "38d6643b08d0dd36d1bc2ca80522879919988d429a52305c7bc124178a467786",
-      "etag": "\"9ae0-661d0a53db75c\"",
-      "last_modified": "Fri, 04 Dec 2026 15:36:53 GMT",
+      "body_sha256": "81f6cf6d56785432227895ad784ac3dbebb4d5ee75c53ad88bb4676e0e9d18b8",
+      "etag": "\"9b19-6620d989cfed1\"",
+      "last_modified": "Mon, 07 Dec 2026 16:19:54 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9281,15 +9281,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "f5f6f836f5deada84211d56797f017631ae482f712713b09cdb01aaf556f0219"
+      "validated_digest": "3d37b9c62f536c8931d3fac7948031ffc5c76e6df0a3c7be961dac89ea59f65d"
     },
     "protonvpn-black-friday": {
       "url": "https://protonvpn.com/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "951b4c3a9baa7def7cccf63033bf7ee03461167a090ace82d0ababef2379e5a7",
-      "etag": "\"84e5-661d0a20cb35a\"",
-      "last_modified": "Fri, 04 Dec 2026 15:36:00 GMT",
+      "body_sha256": "57cd5bae4781b075ad1b5325e08bc265178a1036755b9b2aac29f556cbe4a155",
+      "etag": "\"851b-6620d9983c8a8\"",
+      "last_modified": "Mon, 07 Dec 2026 16:20:09 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9382,253 +9382,26 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "8ef11a7432a96217ecd9b8f25d2e02b2e30d0fe4f90953d614091e49297dcfda"
+      "validated_digest": "4e7d47684ca2c2b517139e619c39ca24c68fa9248b866ecc1223a6bf0e113c2f"
     },
     "hak5-hacked-november": {
       "url": "https://shop.hak5.org/pages/hacked-november",
       "adapter": "hak5",
       "adapter_version": 8,
-      "body_sha256": "a1a20ff5f6cd3f6110cc88be278f51b667bf52a7365fbe9910209a1f10837ff2",
-      "etag": "W/\"sfr:computation:v2:b3cdd6095cf2a96cab011fb83ba784393d581739786469b8658f5e794aac64a6:06acfb04f3891f7ec72912663a3628cf\"",
+      "body_sha256": "d7e129173f2dbeef37a698620ecee5ca72f1a07cea3e642b2dd1f97f1021b07e",
+      "etag": "W/\"sfr:computation:v2:5a98efc08e8902e1a8633f73e4dd9d792f6e937652a7730aa576c7394e5a5230:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null,
-      "deals": [
-        {
-          "id": "7eb440c847ffe6584da9949c",
-          "vendor": "Hak5",
-          "product": "Essential Ducky Gift Pack",
-          "description": "Essential Ducky Gift Pack listed on the Hak5 store sale page.",
-          "category": "hardware",
-          "topics": [
-            "hardware-physical",
-            "offensive-security"
-          ],
-          "campaign_type": "general_promotion",
-          "campaign_year": 2026,
-          "eligibility_basis": "vendor_campaign_window",
-          "eligibility_evidence": {
-            "campaign_text": "Hacked November - Hak5 Holiday Gift Packs Up to 60% OFF Holiday Gift Packs.",
-            "official_corroboration": true,
-            "vendor_page": true,
-            "scope": "Product cards with their own current and crossed-out prices on the vendor sale page",
-            "checkout_tested": false
-          },
-          "source_id": "hak5-hacked-november",
-          "source_url": "https://shop.hak5.org/pages/hacked-november",
-          "discovery_urls": [],
-          "offer_url": "https://shop.hak5.org/collections/holiday-gift-packs/products/essential-ducky-gift-pack",
-          "coupon": null,
-          "currency": "USD",
-          "currency_symbol": "$",
-          "sale_price": 99.0,
-          "regular_price": 245.0,
-          "discount_percent": 59.59,
-          "billing_period": null,
-          "conditions": [
-            "Vendor-published store listing; checkout not tested.",
-            "Expiry is not published. Tax, shipping and regional eligibility not established."
-          ],
-          "scope": [
-            "Hak5 store listing; variants and regional eligibility unspecified"
-          ],
-          "starts_at": null,
-          "ends_at": null,
-          "expiry_label": null,
-          "verification_status": "vendor_published",
-          "last_offer_confirmed_at": null,
-          "first_seen_at": null,
-          "price_history": [],
-          "evidence_excerpt": "Essential Ducky Gift Pack: $99 instead of $245 (59.59% off) on \"Hacked November - Hak5\".",
-          "marketplace": false,
-          "reference_price_basis": "vendor_advertised"
-        },
-        {
-          "id": "f9c3b11950534e44641d3c70",
-          "vendor": "Hak5",
-          "product": "Hotplug Duo Gift Pack",
-          "description": "Hotplug Duo Gift Pack listed on the Hak5 store sale page.",
-          "category": "hardware",
-          "topics": [
-            "hardware-physical",
-            "offensive-security"
-          ],
-          "campaign_type": "general_promotion",
-          "campaign_year": 2026,
-          "eligibility_basis": "vendor_campaign_window",
-          "eligibility_evidence": {
-            "campaign_text": "Hacked November - Hak5 Holiday Gift Packs Up to 60% OFF Holiday Gift Packs.",
-            "official_corroboration": true,
-            "vendor_page": true,
-            "scope": "Product cards with their own current and crossed-out prices on the vendor sale page",
-            "checkout_tested": false
-          },
-          "source_id": "hak5-hacked-november",
-          "source_url": "https://shop.hak5.org/pages/hacked-november",
-          "discovery_urls": [],
-          "offer_url": "https://shop.hak5.org/collections/holiday-gift-packs/products/hotplug-duo-gift-pack",
-          "coupon": null,
-          "currency": "USD",
-          "currency_symbol": "$",
-          "sale_price": 299.0,
-          "regular_price": 390.0,
-          "discount_percent": 23.33,
-          "billing_period": null,
-          "conditions": [
-            "Vendor-published store listing; checkout not tested.",
-            "Expiry is not published. Tax, shipping and regional eligibility not established."
-          ],
-          "scope": [
-            "Hak5 store listing; variants and regional eligibility unspecified"
-          ],
-          "starts_at": null,
-          "ends_at": null,
-          "expiry_label": null,
-          "verification_status": "vendor_published",
-          "last_offer_confirmed_at": null,
-          "first_seen_at": null,
-          "price_history": [],
-          "evidence_excerpt": "Hotplug Duo Gift Pack: $299 instead of $390 (23.33% off) on \"Hacked November - Hak5\".",
-          "marketplace": false,
-          "reference_price_basis": "vendor_advertised"
-        },
-        {
-          "id": "f1eff7b5a679990fd6a7b7ef",
-          "vendor": "Hak5",
-          "product": "WiFi Wardrive Gift Pack",
-          "description": "WiFi Wardrive Gift Pack listed on the Hak5 store sale page.",
-          "category": "hardware",
-          "topics": [
-            "hardware-physical",
-            "offensive-security"
-          ],
-          "campaign_type": "general_promotion",
-          "campaign_year": 2026,
-          "eligibility_basis": "vendor_campaign_window",
-          "eligibility_evidence": {
-            "campaign_text": "Hacked November - Hak5 Holiday Gift Packs Up to 60% OFF Holiday Gift Packs.",
-            "official_corroboration": true,
-            "vendor_page": true,
-            "scope": "Product cards with their own current and crossed-out prices on the vendor sale page",
-            "checkout_tested": false
-          },
-          "source_id": "hak5-hacked-november",
-          "source_url": "https://shop.hak5.org/pages/hacked-november",
-          "discovery_urls": [],
-          "offer_url": "https://shop.hak5.org/collections/holiday-gift-packs/products/wifi-wardrive-gift-pack",
-          "coupon": null,
-          "currency": "USD",
-          "currency_symbol": "$",
-          "sale_price": 369.0,
-          "regular_price": 475.0,
-          "discount_percent": 22.32,
-          "billing_period": null,
-          "conditions": [
-            "Vendor-published store listing; checkout not tested.",
-            "Expiry is not published. Tax, shipping and regional eligibility not established."
-          ],
-          "scope": [
-            "Hak5 store listing; variants and regional eligibility unspecified"
-          ],
-          "starts_at": null,
-          "ends_at": null,
-          "expiry_label": null,
-          "verification_status": "vendor_published",
-          "last_offer_confirmed_at": null,
-          "first_seen_at": null,
-          "price_history": [],
-          "evidence_excerpt": "WiFi Wardrive Gift Pack: $369 instead of $475 (22.32% off) on \"Hacked November - Hak5\".",
-          "marketplace": false,
-          "reference_price_basis": "vendor_advertised"
-        },
-        {
-          "id": "480f7ff8d8a7e02626245c0c",
-          "vendor": "Hak5",
-          "product": "Glytch Crash Kit",
-          "description": "Glytch Crash Kit listed on the Hak5 store sale page.",
-          "category": "hardware",
-          "topics": [
-            "hardware-physical",
-            "offensive-security"
-          ],
-          "campaign_type": "general_promotion",
-          "campaign_year": 2026,
-          "eligibility_basis": "vendor_campaign_window",
-          "eligibility_evidence": {
-            "campaign_text": "Hacked November - Hak5 Holiday Gift Packs Up to 60% OFF Holiday Gift Packs.",
-            "official_corroboration": true,
-            "vendor_page": true,
-            "scope": "Product cards with their own current and crossed-out prices on the vendor sale page",
-            "checkout_tested": false
-          },
-          "source_id": "hak5-hacked-november",
-          "source_url": "https://shop.hak5.org/pages/hacked-november",
-          "discovery_urls": [],
-          "offer_url": "https://shop.hak5.org/collections/regios-discount/products/glytch-crash-kit",
-          "coupon": null,
-          "currency": "USD",
-          "currency_symbol": "$",
-          "sale_price": 99.0,
-          "regular_price": 120.0,
-          "discount_percent": 17.5,
-          "billing_period": null,
-          "conditions": [
-            "Vendor-published store listing; checkout not tested.",
-            "Expiry is not published. Tax, shipping and regional eligibility not established."
-          ],
-          "scope": [
-            "Hak5 store listing; variants and regional eligibility unspecified"
-          ],
-          "starts_at": null,
-          "ends_at": null,
-          "expiry_label": null,
-          "verification_status": "vendor_published",
-          "last_offer_confirmed_at": null,
-          "first_seen_at": null,
-          "price_history": [],
-          "evidence_excerpt": "Glytch Crash Kit: $99 instead of $120 (17.50% off) on \"Hacked November - Hak5\".",
-          "marketplace": false,
-          "reference_price_basis": "vendor_advertised"
-        }
-      ],
+      "deals": [],
       "candidates": [
         {
           "source_id": "hak5-hacked-november",
-          "product": "O.MG Gift Pack",
-          "reason": "variant_price_range_needs_review",
-          "evidence_excerpt": "🎁 O.MG Gift Pack from $215 $245"
-        },
-        {
-          "source_id": "hak5-hacked-november",
-          "product": "Best Sellers Gift Pack",
-          "reason": "variant_price_range_needs_review",
-          "evidence_excerpt": "🎁 Best Sellers Gift Pack from $674 $1,020"
-        },
-        {
-          "source_id": "hak5-hacked-november",
-          "product": "Red Team Gift Pack",
-          "reason": "variant_price_range_needs_review",
-          "evidence_excerpt": "🎁 Red Team Gift Pack from $999 $1,425"
-        },
-        {
-          "source_id": "hak5-hacked-november",
-          "product": "USB Rubber Ducky",
-          "reason": "variant_price_range_needs_review",
-          "evidence_excerpt": "USB Rubber Ducky from $99 $170"
-        },
-        {
-          "source_id": "hak5-hacked-november",
-          "product": "WiFi Pineapple Pager",
-          "reason": "variant_price_range_needs_review",
-          "evidence_excerpt": "WiFi Pineapple Pager from $299 $320"
-        },
-        {
-          "source_id": "hak5-hacked-november",
-          "product": "O.MG Plug",
-          "reason": "variant_price_range_needs_review",
-          "evidence_excerpt": "O.MG Plug from $85"
+          "source_url": "https://shop.hak5.org/pages/hacked-november",
+          "reason": "hak5_campaign_missing_or_changed",
+          "evidence_excerpt": "Hacked November - Hak5 Holiday Gift Packs Up to 60% OFF Holiday Gift Packs."
         }
       ],
-      "status": "confirmed",
-      "validated_digest": "b79f1ede48684fec36534e075dc60dbcaad2b58986b0724374fffb2db332047c"
+      "status": "discovery",
+      "validated_digest": "52f362b3fbebd566de1bf05eee2499386a6ca8202b2238d68014cfd4e3afdeaf"
     },
     "offsec-learn-one": {
       "url": "https://www.offsec.com/products/learn-one/",
@@ -9823,7 +9596,7 @@
       "url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "76a5ea9c7ba3f67c0881757d2041b69fb64945a063e044146dc086d0dc2ae075",
+      "body_sha256": "14984d6a0670f20870851dc1e94728e2894412b2114447e5eaeaff971e063cc5",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -9843,7 +9616,7 @@
           "source_id": "totalsem-early-black-friday",
           "discovery_url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
           "offer_url": "https://www.totalsem.com/privacy-policy/",
-          "section": "Studying Certifications This Winter: Study Style and the SY0-801 Transition",
+          "section": "The IT Career Gift Guide: What to Get the Aspiring Techie (or Yourself) This Year",
           "page_heading": "Early Black Friday: 25% Off IT Training, Plus What’s New This Season",
           "published_at": "2026-11-10T18:23:45+00:00",
           "reason": "needs_official_2026_evidence",
@@ -9852,70 +9625,10 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "793a75b664ca66afb254c113d10102cb244899e49cd1f290a3d7c2f1570bd34c"
+      "validated_digest": "6a96387bab22b5dc2816246daacbc6f4132e448e7fba1866e2f39b08106e62e5"
     }
   },
   "candidates": [
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://faxio.app/pricing?utm_source=awesome_bfcm_twf&utm_medium=deal_listing&utm_campaign=black_friday_2026",
-      "section": "💼 Business, Finance & Operations",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://dashcanvas.dev/?utm_source=github&utm_medium=deal-list&utm_campaign=bf&utm_content=twf",
-      "section": "🧑‍💻 Developer Tools",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://synap402.com/?utm_source=github&utm_medium=awesome-bfcm&utm_campaign=black-friday-2026",
-      "section": "🧑‍💻 Developer Tools",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://gridpin.dev/buy?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#snapshot",
-      "section": "🧑‍💻 Developer Tools",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://springprompt.com/plans?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🧑‍💻 Developer Tools",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://getpylaunch.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🧱 Boilerplates & Starter Kits",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
     {
       "source_id": "github-twf-nikhila",
       "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
@@ -17921,6 +17634,47 @@
       "section": "💼 Business & Operations",
       "reason": "needs_official_2026_evidence",
       "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "hak5-hacked-november",
+      "deal_id": "f1eff7b5a679990fd6a7b7ef",
+      "reason": "withdrawn_or_no_longer_matched",
+      "last_offer_confirmed_at": "2026-12-07T13:17:31Z"
+    },
+    {
+      "source_id": "hak5-hacked-november",
+      "deal_id": "f9c3b11950534e44641d3c70",
+      "reason": "withdrawn_or_no_longer_matched",
+      "last_offer_confirmed_at": "2026-12-07T13:17:31Z"
+    },
+    {
+      "source_id": "hak5-hacked-november",
+      "deal_id": "7eb440c847ffe6584da9949c",
+      "reason": "withdrawn_or_no_longer_matched",
+      "last_offer_confirmed_at": "2026-12-07T13:17:31Z"
+    },
+    {
+      "source_id": "hak5-hacked-november",
+      "deal_id": "480f7ff8d8a7e02626245c0c",
+      "reason": "withdrawn_or_no_longer_matched",
+      "last_offer_confirmed_at": "2026-12-07T13:17:31Z"
+    },
+    {
+      "source_id": "hak5-hacked-november",
+      "source_url": "https://shop.hak5.org/pages/hacked-november",
+      "reason": "hak5_campaign_missing_or_changed",
+      "evidence_excerpt": "Hacked November - Hak5 Holiday Gift Packs Up to 60% OFF Holiday Gift Packs."
+    },
+    {
+      "source_id": "totalsem-early-black-friday",
+      "discovery_url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
+      "offer_url": "https://www.totalsem.com/privacy-policy/",
+      "section": "The IT Career Gift Guide: What to Get the Aspiring Techie (or Yourself) This Year",
+      "page_heading": "Early Black Friday: 25% Off IT Training, Plus What’s New This Season",
+      "published_at": "2026-11-10T18:23:45+00:00",
+      "reason": "needs_official_2026_evidence",
       "campaign_year": null,
       "automatic_publication": false
     }
