@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T10:44:03Z",
+  "updated_at": "2026-12-15T07:58:38Z",
   "http_cache": {
     "github-0x90n": {
       "url": "https://raw.githubusercontent.com/0x90n/Infosec-Black-Friday/master/README.md",
@@ -2962,8 +2962,8 @@
       "url": "https://raw.githubusercontent.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals/main/README.md",
       "adapter": "github_markdown",
       "adapter_version": 8,
-      "body_sha256": "d3ca17cbe9f7c4b431e7600e101ed37f90f4241ae52fc61671edddcfc38afaa6",
-      "etag": "W/\"77febbb8bc081efb240b9a5107b88b26ed8483500c06f9005cac218b0a7aab18\"",
+      "body_sha256": "d7d5b118f437473ff37e28b252cc520d06c8569642f8a5a436729915e4064288",
+      "etag": "W/\"6b433bd07ba1be000078528b763685b51038dec079637913724df71b6b7c0939\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -3721,6 +3721,26 @@
           "source_id": "github-twf-nikhila",
           "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
           "offer_url": "https://molyin.com/black-friday?utm_source=github_bfcm",
+          "section": "🎬 Video, Audio & Podcasting",
+          "reason": "needs_official_2026_evidence",
+          "entry_status": "discovered",
+          "campaign_year": null,
+          "automatic_publication": false
+        },
+        {
+          "source_id": "github-twf-nikhila",
+          "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+          "offer_url": "https://apps.apple.com/us/app/dual-camera-multicam-lailens/id6791878094?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+          "section": "🎬 Video, Audio & Podcasting",
+          "reason": "needs_official_2026_evidence",
+          "entry_status": "discovered",
+          "campaign_year": null,
+          "automatic_publication": false
+        },
+        {
+          "source_id": "github-twf-nikhila",
+          "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+          "offer_url": "https://apps.apple.com/us/app/tritake-vlog-teleprompter/id6837666594?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
           "section": "🎬 Video, Audio & Podcasting",
           "reason": "needs_official_2026_evidence",
           "entry_status": "discovered",
@@ -6946,30 +6966,10 @@
           "entry_status": "discovered",
           "campaign_year": null,
           "automatic_publication": false
-        },
-        {
-          "source_id": "github-twf-nikhila",
-          "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-          "offer_url": "https://plomer.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-          "section": "🧑‍💻 Developer Tools",
-          "reason": "needs_official_2026_evidence",
-          "entry_status": "discovered",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "github-twf-nikhila",
-          "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-          "offer_url": "https://servercompass.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-          "section": "🧑‍💻 Developer Tools",
-          "reason": "needs_official_2026_evidence",
-          "entry_status": "discovered",
-          "campaign_year": null,
-          "automatic_publication": false
         }
       ],
       "status": "discovery",
-      "validated_digest": "89efc3f6e07008844a6b2102c55f8553173ef9aef18d807ae40ef81a4141bc39"
+      "validated_digest": "fb78cd89dd6b140c80130f06523d632b695a8afe01b891913db248f4071f01b6"
     },
     "github-hysnsec": {
       "url": "https://raw.githubusercontent.com/hysnsec/InfoSec-Black-Friday-Cyber-Monday-Deals/main/README.md",
@@ -7078,9 +7078,9 @@
       "url": "https://www.appsecengineer.com/individuals/pricing",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "9e8709a5b6b094d3675de73294a603939af34628da65bc2b9e31e08470d4e25c",
+      "body_sha256": "8afd9ceba0bbf5007137f3a64bcbecf4a6143f594115e4dbf8e96f804d6aa50d",
       "etag": null,
-      "last_modified": "Mon, 14 Dec 2026 10:43:50 GMT",
+      "last_modified": "Tue, 15 Dec 2026 07:58:25 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7088,7 +7088,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://learning.appsecengineer.com/",
           "section": "",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7099,7 +7099,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://checkout.appsecengineer.com/free-trial",
           "section": "7-days Free Trial",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7110,7 +7110,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://checkout.appsecengineer.com/individual/monthly/pro_plus",
           "section": "Pro Plus",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7121,7 +7121,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://checkout.appsecengineer.com/individual/annual/pro_plus",
           "section": "Pro Plus",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7132,7 +7132,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://checkout.appsecengineer.com/individual/monthly/pro",
           "section": "Pro",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7143,7 +7143,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://checkout.appsecengineer.com/individual/annual/pro",
           "section": "Pro",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7154,7 +7154,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://checkout.appsecengineer.com/devsecops_certification_pro_access",
           "section": "$599",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7165,7 +7165,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://checkout.appsecengineer.com/devsecops_certification_pro_plus_access",
           "section": "$699",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7176,7 +7176,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://www.g2.com/products/appsecengineer/reviews",
           "section": "FAQ",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7187,7 +7187,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://www.gartner.com/peer-insights/login/reviews?TARGET=https%3A%2F%2Fwww.gartner.com%2Fapi%2Fauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3Dpi-reviews-web%26state%3DxUEX27Hm9qc8GOkUH4btJ5_-MNTJiTDqpHBkXeCCZBA%26redirect_uri%3Dhttps%3A%2F%2Fwww.gartner.com%2Freviews%2Fauth%2Fauthorize-completed%3FrefVal%3Dundefined%26regActivity%3Dwrite_a_review%26regChannel%3Dorganic%26code_challenge%3Dm0UtZjL9Zw_BxRYLMoYVK5WFONVHLMUlG5Mt7Mgmago%26code_challenge_method%3Ds256%26step%3D",
           "section": "FAQ",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7198,7 +7198,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://help.appsecengineer.com/",
           "section": "Ready to Elevate Your Security Training?",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7209,7 +7209,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://discord.com/invite/apF25mSwKH",
           "section": "Ready to Elevate Your Security Training?",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7220,7 +7220,7 @@
           "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
           "offer_url": "https://www.tiktok.com/@appsecengineer",
           "section": "Ready to Elevate Your Security Training?",
-          "page_heading": "Hack Your Skills. Save 40%.",
+          "page_heading": "7-days Free Trial",
           "published_at": null,
           "reason": "needs_official_2026_evidence",
           "campaign_year": null,
@@ -7228,15 +7228,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "2d567b18e7c88b7932bd2ccb50bcd69263ada6712b6379429a03a16d1ac89ae1"
+      "validated_digest": "51f2effd8901315070dac05b9174b9727f9e6343fcf0916b458c86963b299505"
     },
     "practical-devsecops-2025": {
       "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2026/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "2f13236e781e75850a7f421953849cd09066e2b20b730c05f9c637c462deeb9e",
+      "body_sha256": "832cced1e61a878e71c9ffd647c8690cdd3dde14796d61ff64e4cef967b3a221",
       "etag": null,
-      "last_modified": "Mon, 14 Dec 2026 03:41:50 GMT",
+      "last_modified": "Tue, 15 Dec 2026 05:09:56 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7307,15 +7307,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "71fbd40f527611a0dd951d51d5dc96bb38fd131aa5507c96e8e23b21abe0b2ba"
+      "validated_digest": "8fd7fb80b9dc4ad437cf25282455b803432b2c5107a691467dd2918ccc1757c9"
     },
     "practical-devsecops-2026": {
       "url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
       "adapter": "practical_devsecops",
       "adapter_version": 8,
-      "body_sha256": "ebbd57ea28fc10625f8654f53ac63c8d6d3a1208f077fd82e0762e898e2a9c41",
+      "body_sha256": "552ed93152168c2534fcac013e57fb61c5704a2a59d26202a062f7817d3837e9",
       "etag": null,
-      "last_modified": "Mon, 14 Dec 2026 10:20:55 GMT",
+      "last_modified": "Tue, 15 Dec 2026 01:42:42 GMT",
       "deals": [
         {
           "id": "22a670c1f241218608ab4875",
@@ -8380,13 +8380,13 @@
         }
       ],
       "status": "confirmed",
-      "validated_digest": "de33a1eb9b61099ef181d3486e715224cce5bab8e92b786847f41b41ca8ac6ad"
+      "validated_digest": "8897c4ec05caf10d0b18c7394a4062f051c1ff0c8c1969484f5ea2dc54adf4a2"
     },
     "bleepingcomputer-offers": {
       "url": "https://www.bleepingcomputer.com/offer/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "73297eb82b174bc26562ad2dd40ff8b86b5250b07eed2d06a55aef96be2b76f5",
+      "body_sha256": "7d3765ad2b91d1b65daff742e586edd812939f6bbf0c61c99806b7d3a40e45cd",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8460,7 +8460,7 @@
         {
           "source_id": "bleepingcomputer-offers",
           "discovery_url": "https://www.bleepingcomputer.com/offer/",
-          "offer_url": "https://www.wiz.io/lp/secure-software-delivery-toolkit?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q2_INB_FORM_Secure-Software-Delivery-Toolkit&sfcid=701Vh00000eljlwIAA&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=Secure-Dev-Bundle",
+          "offer_url": "https://www.wiz.io/lp/incident-response-starter-pack?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q2_INB_FORM_Incident-Response-Starter-Pack&sfcid=701Vh00000eloAWIAY&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=Incident-Response-Bundle",
           "section": "",
           "page_heading": "All Offers",
           "published_at": null,
@@ -8492,13 +8492,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "01846a913ee9b3f5e3a61d2c2ec357ddccae4539ccb14c2a4fcaabb5f1f7bc1f"
+      "validated_digest": "5889ef1a3bd34b5437e1bd1528dc4bf9f9b1d8bbe386ca4a21a2e0cb53bed047"
     },
     "ciphers-security-tracker": {
       "url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "146f7a3a26082413d4176242a118adb6a39856fadb01a0fe508f62e0f5b9e7ea",
+      "body_sha256": "3f0f1a9fb84e32dfd148ddfb5980ec1a34079a7fec4082ffbf69c98bc48d50cf",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8506,40 +8506,7 @@
         {
           "source_id": "ciphers-security-tracker",
           "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://vantagepoint.enciphers.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
-          "section": "Reading",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://learn.ine.com/2026-black-friday-promotions?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
-          "section": "Reading",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
           "offer_url": "https://pentestingexams.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
-          "section": "Reading",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://www.practical-devsecops.com/black-friday-sale-2026/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
           "section": "Reading",
           "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
           "published_at": "2026-10-27T13:46:32+05:30",
@@ -8561,17 +8528,6 @@
         {
           "source_id": "ciphers-security-tracker",
           "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://training.thexero.co.uk/blackfriday?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
-          "section": "Reading",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
           "offer_url": "https://www.modernsecurity.io/courses/ai-security-certification?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
           "section": "Reading",
           "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
@@ -8583,73 +8539,7 @@
         {
           "source_id": "ciphers-security-tracker",
           "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://hacktricks-training.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
-          "section": "Reading",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://www.purevpn.com/vpn-deals/blackfriday?aff=33458&chan=cipher&utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
-          "section": "Reading",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://tcm-sec.com/black-friday-deals/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=top-strip",
-          "section": "Reading",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://vantagepoint.enciphers.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026",
-          "section": "// 02 Featured deals",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://learn.ine.com/2026-black-friday-promotions?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026",
-          "section": "// 02 Featured deals",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
           "offer_url": "https://pentestingexams.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026",
-          "section": "// 02 Featured deals",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://www.practical-devsecops.com/black-friday-sale-2026/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026",
           "section": "// 02 Featured deals",
           "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
           "published_at": "2026-10-27T13:46:32+05:30",
@@ -8671,40 +8561,7 @@
         {
           "source_id": "ciphers-security-tracker",
           "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://training.thexero.co.uk/blackfriday?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026",
-          "section": "// 02 Featured deals",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
           "offer_url": "https://www.modernsecurity.io/courses/ai-security-certification?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026",
-          "section": "// 02 Featured deals",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://hacktricks-training.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026",
-          "section": "// 02 Featured deals",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://tcm-sec.com/black-friday-deals/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026",
           "section": "// 02 Featured deals",
           "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
           "published_at": "2026-10-27T13:46:32+05:30",
@@ -8825,40 +8682,7 @@
         {
           "source_id": "ciphers-security-tracker",
           "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://vantagepoint.enciphers.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
-          "section": "⚡ Latest News",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://learn.ine.com/2026-black-friday-promotions?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
-          "section": "⚡ Latest News",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
           "offer_url": "https://pentestingexams.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
-          "section": "⚡ Latest News",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://www.practical-devsecops.com/black-friday-sale-2026/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
           "section": "⚡ Latest News",
           "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
           "published_at": "2026-10-27T13:46:32+05:30",
@@ -8880,51 +8704,7 @@
         {
           "source_id": "ciphers-security-tracker",
           "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://training.thexero.co.uk/blackfriday?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
-          "section": "⚡ Latest News",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
           "offer_url": "https://www.modernsecurity.io/courses/ai-security-certification?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
-          "section": "⚡ Latest News",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://hacktricks-training.com/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
-          "section": "⚡ Latest News",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://www.purevpn.com/vpn-deals/blackfriday?aff=33458&chan=cipher&utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
-          "section": "⚡ Latest News",
-          "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
-          "published_at": "2026-10-27T13:46:32+05:30",
-          "reason": "needs_official_2026_evidence",
-          "campaign_year": null,
-          "automatic_publication": false
-        },
-        {
-          "source_id": "ciphers-security-tracker",
-          "discovery_url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
-          "offer_url": "https://tcm-sec.com/black-friday-deals/?utm_source=cipherssecurity&utm_medium=referral&utm_campaign=bf2026&utm_content=sidebar",
           "section": "⚡ Latest News",
           "page_heading": "Cybersecurity Black Friday Deals 2026: Training, VPNs, Password Managers",
           "published_at": "2026-10-27T13:46:32+05:30",
@@ -8934,13 +8714,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "8cabc526a79eab52a468e59a406431326d1eb6e04b8c716425cfb4b6316e9357"
+      "validated_digest": "a9be2c064c1b2cb003d138082f258b66d1364a1099ea99c9fa88b08046c5e21f"
     },
     "sans-specials-na": {
       "url": "https://www.sans.org/specials/north-america",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "6c82f861eb78872944a907e64b58d9ff64b3847d07452870559aab9a8d57d3e4",
+      "body_sha256": "77f527badc4333a217ecd0767433715d972b1c3f78c491a822c45d73c32acf37",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8980,14 +8760,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "b5e4ba7a17060dbe69f23c8905a85db9a30b0cec951f3c064e4965a45b8a0165"
+      "validated_digest": "4bd40e49455e02c17110bb2a6372f58377fe7c77b0667d608f91989c3dbdb35a"
     },
     "stacksocial": {
       "url": "https://www.stacksocial.com",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "ec5339fa0c45dd93b738196a61b07d2ef2978a38968c4c7eeaabf956abe8234a",
-      "etag": "W/\"ec5339fa0c45dd93b738196a61b07d2e\"",
+      "body_sha256": "e223fbe4707505919df1e159fa0b77ecfee53cf964922a472abaefe525ecf972",
+      "etag": "W/\"e223fbe4707505919df1e159fa0b77ec\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -9070,15 +8850,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "0d287e369df7036df851a6bcb3d9b11914ca1844f1c6566d74ea9e8a3efb9db9"
+      "validated_digest": "7275e0e93083e5bf55ccf05d59c163b9c9eb1e932115d6c67b0b93d889d827fa"
     },
     "proton-black-friday": {
       "url": "https://proton.me/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "aa1de9299663e7bfdf4241c9e48d22dc371879d212e9fda040e9c3b633a9b4e0",
-      "etag": "\"a1f9-6629502c18790\"",
-      "last_modified": "Mon, 14 Dec 2026 09:53:16 GMT",
+      "body_sha256": "823b0d7fc013339dc87db9b626f54f629f2468949c762f5d46ea5cba3c084d1f",
+      "etag": "\"a1f9-6629a00450e3f\"",
+      "last_modified": "Mon, 14 Dec 2026 15:50:29 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9303,15 +9083,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "9d5a6512ac5269f1a9aebb2d6e1f5866828e86de8784eef53d4b823e64f0e0ef"
+      "validated_digest": "e6be04b6be8d1534b977011f7bc4ac275ba6a0c5026ae9d62771c8c206df892e"
     },
     "protonvpn-black-friday": {
       "url": "https://protonvpn.com/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "d022a5782f34bc9583fe917c2d2c8767381c13e10793e506f16a4641eeea0ee5",
-      "etag": "\"8675-662950c7c3cf2\"",
-      "last_modified": "Mon, 14 Dec 2026 09:55:59 GMT",
+      "body_sha256": "c9c9636a9b25b6480c51fa9d907c902a1d828421b70df86ee9f80a1b7ef34814",
+      "etag": "\"8677-662997efaa4ff\"",
+      "last_modified": "Mon, 14 Dec 2026 15:14:20 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9404,14 +9184,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "620c26bf702137b018cfbc8212f8a647dd9d46403fa443b220ca709f3af2ce19"
+      "validated_digest": "fe7ce828fae434797aef8e94206da99a7d3545d66f916b182eb581b697956196"
     },
     "hak5-hacked-november": {
       "url": "https://shop.hak5.org/pages/hacked-november",
       "adapter": "hak5",
       "adapter_version": 8,
-      "body_sha256": "c592e099511264b38a5b50f4bd244e592d4213ec15f53d374abfb9505dcb447f",
-      "etag": "W/\"sfr:computation:v2:85b208cfdccffdf9776704a458c570d3a7525f4c22849fea46ed5d582598b362:67719196f12e2d51d39334c7fdbb8507\"",
+      "body_sha256": "fe6ec08a6c02c5b1e547d09be6949bffb841722d154f17efc9ab5029dfba701d",
+      "etag": "W/\"sfr:computation:v2:8f26c87150151c79baa18539e909e4a92e0d2530b5ed040b20ac9a5eeb67fc06:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -9423,15 +9203,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "cf042621487401963abea641a69e152fa0db1c1dc2b093b39a9fa2b468c466ed"
+      "validated_digest": "92f3f5878461a1bd5aa9f554135d2cee647496fec6fcdd6464c31cbf66fb0249"
     },
     "offsec-learn-one": {
       "url": "https://www.offsec.com/products/learn-one/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "112fc8a120dce201e0c951116a42fc2dcbd9c337d235ed45d3953d10f603e13d",
-      "etag": "\"17186-66268cf667688-gzip\"",
-      "last_modified": "Sat, 12 Dec 2026 05:09:15 GMT",
+      "body_sha256": "e1c4d2b0bafc443ee30ddf709637500c4648d114d47c16053d19441a05d1febe",
+      "etag": "\"172e8-6629c36fc760e-gzip\"",
+      "last_modified": "Mon, 14 Dec 2026 18:28:57 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9612,15 +9392,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "ebaaadb5d9bde44d08b1b0a7917291f3343086f2566947d735f4fbfafd2014bf"
+      "validated_digest": "4fee9c8b12028914a8a0958f4ac176249e077121a092855cd15745853c513b45"
     },
     "totalsem-early-black-friday": {
       "url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "fcd1d8ce9280fd7d98682145644f020f8fb2ef2916925898e36d401a216e770f",
+      "body_sha256": "b30a4d2160df3c1a63a946056efb20ff3327aff0261748d9ee1d1d30d089b5f2",
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 23:08:41 GMT",
+      "last_modified": null,
       "deals": [],
       "candidates": [
         {
@@ -9647,209 +9427,10 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "0018646759e7045a2cc4f90972047ec1f8adef87474cd6ca5da175156ba4fdd6"
+      "validated_digest": "5e5764e8639842db4fcd12ea0103ae6284b45aaaab60df24b631a0231a076baa"
     }
   },
   "candidates": [
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://wovo.one/?ref=twf2026&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing",
-      "section": "📝 AI Assistants & Writing",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://orwellix.com/lifetime-deal?utm_source=twf-awesome-bfcm&utm_medium=deal-directory&utm_campaign=lifetime-deal-2026",
-      "section": "📝 AI Assistants & Writing",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://screenpipe.com/black-friday?utm_content=twf-nikhila",
-      "section": "📝 AI Assistants & Writing",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://citewing.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🔍 SEO & AI Search Visibility",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://citewing.com/directory-submission-service?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🔍 SEO & AI Search Visibility",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://autx.ai/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🔍 SEO & AI Search Visibility",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://outpublished.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🔍 SEO & AI Search Visibility",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://getlinkbunny.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#black-friday-2026",
-      "section": "🔍 SEO & AI Search Visibility",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://listmy.site/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🔍 SEO & AI Search Visibility",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://surl.li/en?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "📣 Marketing, Social & Lead Gen",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://utobo.com/email/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "📣 Marketing, Social & Lead Gen",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://bugsmash.io/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "💼 Business, Finance & Operations",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://www.autentique.com.br/en?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "💼 Business, Finance & Operations",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://miget.com/plans?utm_source=twf-nikhila&utm_medium=deal-list&utm_campaign=bf2026",
-      "section": "🧑‍💻 Developer Tools",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://uptimecheck.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=black-week-2026",
-      "section": "🧑‍💻 Developer Tools",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://vibeisland.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "🧑‍💻 Developer Tools",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "hak5-hacked-november",
-      "product": "WiFi Wardrive Gift Pack",
-      "reason": "variant_price_range_needs_review",
-      "evidence_excerpt": "🎁 WiFi Wardrive Gift Pack from $369 $475"
-    },
-    {
-      "source_id": "offsec-learn-one",
-      "discovery_url": "https://www.offsec.com/products/learn-one/",
-      "offer_url": "https://portal.offsec.com/sign-in/",
-      "section": "",
-      "page_heading": "Learn One",
-      "published_at": null,
-      "reason": "needs_official_2026_evidence",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "offsec-learn-one",
-      "discovery_url": "https://www.offsec.com/products/learn-one/",
-      "offer_url": "https://cta-redirect.hubspot.com/cta/redirect/51524431/064809ed-5dc5-4a88-8a1a-448d53d8c285",
-      "section": "Level 20",
-      "page_heading": "Learn One",
-      "published_at": null,
-      "reason": "needs_official_2026_evidence",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "offsec-learn-one",
-      "discovery_url": "https://www.offsec.com/products/learn-one/",
-      "offer_url": "https://cta-redirect.hubspot.com/cta/redirect/51524431/c920eb11-27c1-49b3-815c-882486ee6ed6",
-      "section": "Level 20",
-      "page_heading": "Learn One",
-      "published_at": null,
-      "reason": "needs_official_2026_evidence",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
     {
       "source_id": "offsec-learn-one",
       "discovery_url": "https://www.offsec.com/products/learn-one/",
@@ -17700,6 +17281,219 @@
       "section": "Holiday Study Plan: Get CompTIA Certified Over the Break",
       "page_heading": "Early Black Friday: 25% Off IT Training, Plus What’s New This Season",
       "published_at": "2026-11-10T18:23:45+00:00",
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://apps.apple.com/us/app/dual-camera-multicam-lailens/id6791878094?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "🎬 Video, Audio & Podcasting",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://apps.apple.com/us/app/tritake-vlog-teleprompter/id6837666594?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "🎬 Video, Audio & Podcasting",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://rewritebar.com?ref=twf-nikhila&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "📝 AI Assistants & Writing",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://www.rezi.ai/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "📝 AI Assistants & Writing",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://fluentmac.app/?ref=twf-nikhila&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "📝 AI Assistants & Writing",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://aymo.ai/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "📝 AI Assistants & Writing",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://logicballs.com/blog/black-friday-deals?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "📝 AI Assistants & Writing",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://learning.appsecengineer.com/",
+      "section": "",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://checkout.appsecengineer.com/free-trial",
+      "section": "7-days Free Trial",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://checkout.appsecengineer.com/individual/monthly/pro_plus",
+      "section": "Pro Plus",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://checkout.appsecengineer.com/individual/annual/pro_plus",
+      "section": "Pro Plus",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://checkout.appsecengineer.com/individual/monthly/pro",
+      "section": "Pro",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://checkout.appsecengineer.com/individual/annual/pro",
+      "section": "Pro",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://checkout.appsecengineer.com/devsecops_certification_pro_access",
+      "section": "$599",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://checkout.appsecengineer.com/devsecops_certification_pro_plus_access",
+      "section": "$699",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://www.g2.com/products/appsecengineer/reviews",
+      "section": "FAQ",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://www.gartner.com/peer-insights/login/reviews?TARGET=https%3A%2F%2Fwww.gartner.com%2Fapi%2Fauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3Dpi-reviews-web%26state%3DxUEX27Hm9qc8GOkUH4btJ5_-MNTJiTDqpHBkXeCCZBA%26redirect_uri%3Dhttps%3A%2F%2Fwww.gartner.com%2Freviews%2Fauth%2Fauthorize-completed%3FrefVal%3Dundefined%26regActivity%3Dwrite_a_review%26regChannel%3Dorganic%26code_challenge%3Dm0UtZjL9Zw_BxRYLMoYVK5WFONVHLMUlG5Mt7Mgmago%26code_challenge_method%3Ds256%26step%3D",
+      "section": "FAQ",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://help.appsecengineer.com/",
+      "section": "Ready to Elevate Your Security Training?",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://discord.com/invite/apF25mSwKH",
+      "section": "Ready to Elevate Your Security Training?",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "appsecengineer-pricing",
+      "discovery_url": "https://www.appsecengineer.com/individuals/pricing",
+      "offer_url": "https://www.tiktok.com/@appsecengineer",
+      "section": "Ready to Elevate Your Security Training?",
+      "page_heading": "7-days Free Trial",
+      "published_at": null,
       "reason": "needs_official_2026_evidence",
       "campaign_year": null,
       "automatic_publication": false
