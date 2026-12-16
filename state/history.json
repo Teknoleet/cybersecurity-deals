@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:53:25Z",
+  "updated_at": "2026-12-16T22:38:21Z",
   "http_cache": {
     "github-0x90n": {
       "url": "https://raw.githubusercontent.com/0x90n/Infosec-Black-Friday/master/README.md",
@@ -2962,8 +2962,8 @@
       "url": "https://raw.githubusercontent.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals/main/README.md",
       "adapter": "github_markdown",
       "adapter_version": 8,
-      "body_sha256": "70e828509c8e8877e899fb3e82dc163179b2d70cffec6751d4c5ae91d63577c9",
-      "etag": "W/\"7f310d6b50725a9e9ee4fac65a4dd48585dfaa25efa329f883b665011bd09872\"",
+      "body_sha256": "b52f5ca47b7cc9a587b0808dd3045ae45a7be2eb53e29ef4f213f1318d392fcf",
+      "etag": "W/\"58f13a2c79f2bba3dd24b32fe50f96cc06838d0f274c1f3ea184a03110ef6119\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -6969,7 +6969,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "7264820e56d86e76c42846f839f8a2883ebe9496ca76c5eabb0a4ec3c8f8cae7"
+      "validated_digest": "4ed69f8c1c59e320a823c82e147a9bdd4a5d98bb5338d5b3479ad470ccc9dc33"
     },
     "github-hysnsec": {
       "url": "https://raw.githubusercontent.com/hysnsec/InfoSec-Black-Friday-Cyber-Monday-Deals/main/README.md",
@@ -7234,9 +7234,9 @@
       "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2026/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "2aaa5a4cd1782284b0836921ce646848f519a0f33c161c791cb89dd9fccd0cb2",
+      "body_sha256": "953527545e296571f6a6dcbc228f58c0a19450a41baf529aae98b109dae5f8ab",
       "etag": null,
-      "last_modified": "Wed, 16 Dec 2026 07:53:28 GMT",
+      "last_modified": "Wed, 16 Dec 2026 19:10:45 GMT",
       "deals": [],
       "candidates": [
         {
@@ -7307,15 +7307,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "640ad267a55589a37ec5913e06a45d3f231be1394f2d2ce758ecfe092d0b7c52"
+      "validated_digest": "7aaf1850dae4d3fc138c676600a4399c9a83566d24ff5c259cfa458f2df317a9"
     },
     "practical-devsecops-2026": {
       "url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
       "adapter": "practical_devsecops",
       "adapter_version": 8,
-      "body_sha256": "f8d0892fc0e131ae7cb0c2ee8969e7bf6419f349d16c63ebe3f2bfdd993c5c9e",
+      "body_sha256": "5a71c44292a1f04d4fb484b937bcb8b8cbe648c80907025abcda388a9a4a0f4d",
       "etag": null,
-      "last_modified": "Wed, 16 Dec 2026 08:55:45 GMT",
+      "last_modified": "Wed, 16 Dec 2026 19:54:46 GMT",
       "deals": [
         {
           "id": "22a670c1f241218608ab4875",
@@ -8380,13 +8380,13 @@
         }
       ],
       "status": "confirmed",
-      "validated_digest": "f0b483e9dd2c1b865265126a080b6ebfb99e93acb94e813e116939921cfa8731"
+      "validated_digest": "d22247ae62015f782bef5ed8bc37f47968c96a668abce7659ed7dd04bf252aee"
     },
     "bleepingcomputer-offers": {
       "url": "https://www.bleepingcomputer.com/offer/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "10ff8103f989734a2eb20cfde214950626f6de3d427227b44735cdc79317f4fd",
+      "body_sha256": "1468bf6794cf77c803770a2e7dafe5ff3264a10b0252f5749d8e0090ef4e51fe",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8492,15 +8492,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "6a3845e297d5b2db6a151157ae75e007e2c6386da13551941c09b07abe1fe11d"
+      "validated_digest": "0b0de2dcc73d62dfd4a3d52ca5520faa37d4f97bd55ab041c48379aeeba06b2c"
     },
     "ciphers-security-tracker": {
       "url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "7c80aed97fd8f3c27dacc047d6de6125e3d9f69977fe88f3614677a5c8aa39fa",
+      "body_sha256": "b5d6645f3221cb9cbd04b29509b64027ca6935cc27de33135cecf26a7f1ee982",
       "etag": null,
-      "last_modified": null,
+      "last_modified": "Wed, 16 Dec 2026 09:49:27 GMT",
       "deals": [],
       "candidates": [
         {
@@ -8714,13 +8714,13 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "df5e5a57412c540b04e605d1dfdd2330c70cb7941dae508a927ae70c72df238f"
+      "validated_digest": "89dd6f33cedeaaafe8c89cf4f03d5fc2de6fecba060126ae3865bbead072c782"
     },
     "sans-specials-na": {
       "url": "https://www.sans.org/specials/north-america",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "9a5b91685516957da72f8c530548b18f7ea3c6e18d24d1c997f59f5fe30b0130",
+      "body_sha256": "fc23a3450fa51729955b0d5c53115752befff4f9dbc599a1b4d21c502febe3e1",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8760,14 +8760,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "c1ffc74fa1e13673513617c474660857549f3b2eb863577ad01384b8066cedb6"
+      "validated_digest": "5e805bf7fbb16f19803e3499fbfebd7a39cae1b5caad4270a6c29c367ffbc876"
     },
     "stacksocial": {
       "url": "https://www.stacksocial.com",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "6628d35b5320d269162f806239e29a5288545a464203d519db9ed367010520d6",
-      "etag": "W/\"6628d35b5320d269162f806239e29a52\"",
+      "body_sha256": "1f334b9b883acda905d5c43d7ae4224d9371a8ca8a23c5c0b90dc07d01e05708",
+      "etag": "W/\"1f334b9b883acda905d5c43d7ae4224d\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -8850,15 +8850,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "b806a7e6aef42862c78be70bb3f05efb2a9a3ae431cfcda23b936230563c658a"
+      "validated_digest": "602b80c2bd7e347d6c455447d1f3f8b401a5bcc542ff6a865aea2b379aa3bcce"
     },
     "proton-black-friday": {
       "url": "https://proton.me/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
       "body_sha256": "5777f7ad81d6fb078652a395af6f100f08bb91f51643f2a3a5a6000cbde679b1",
-      "etag": "\"a1f7-662bfbd53420c\"",
-      "last_modified": "Wed, 16 Dec 2026 12:51:54 GMT",
+      "etag": "\"a1f7-662bfbde69dc1\"",
+      "last_modified": "Wed, 16 Dec 2026 12:52:04 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9090,8 +9090,8 @@
       "adapter": "html_discovery",
       "adapter_version": 8,
       "body_sha256": "b8ee8b8984b1eb28f1998ae939f8a88b49de44183876e21b2bb5f6401fd92e5c",
-      "etag": "\"86ab-662be9f70e667\"",
-      "last_modified": "Wed, 16 Dec 2026 11:31:58 GMT",
+      "etag": "\"86ab-662be9f8ac908\"",
+      "last_modified": "Wed, 16 Dec 2026 11:32:00 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9190,8 +9190,8 @@
       "url": "https://shop.hak5.org/pages/hacked-november",
       "adapter": "hak5",
       "adapter_version": 8,
-      "body_sha256": "eb54392157dc18cea5361fcd957b260236a7f2007a5a5d05c22f35d04f5ff8a1",
-      "etag": "W/\"sfr:computation:v2:773be31f16074ae3d4b88f9121da2aafc743fd95969da9499235d3b70ec40397:62b1a0a3e6f38515e1ba729bee211379\"",
+      "body_sha256": "0e2d1173a243adbba38d53422ba451e2a629437c89b337f4b4b7ed58d30266e5",
+      "etag": "W/\"sfr:computation:v2:c5c7be6f6940e39b697c8a0654d20f609a6b0dec42978d0aa172bf5c326acc1a:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -9203,15 +9203,15 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "72c56f3be0964f5c33d6a1ce77c8823b218a434e938466c042b2bdb4faaaf5a7"
+      "validated_digest": "e10252e6116ce99a96ecfff9924164d5a220ee1227612ba1b49a37752d16c94e"
     },
     "offsec-learn-one": {
       "url": "https://www.offsec.com/products/learn-one/",
       "adapter": "html_discovery",
       "adapter_version": 8,
       "body_sha256": "8391fa229c195318ff3620e0303fd2aca6a53c23b7aa1ff5150e663c39595029",
-      "etag": "\"172e3-662c10d6f53c5-gzip\"",
-      "last_modified": "Wed, 16 Dec 2026 14:25:53 GMT",
+      "etag": "\"172e3-662c1ba0a9f2f-gzip\"",
+      "last_modified": "Wed, 16 Dec 2026 15:14:09 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9398,7 +9398,7 @@
       "url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "7f70db105f2e79268546e52fec20da744418bd1d111ea9d4488b6600dd3a9637",
+      "body_sha256": "15f896e3c94affa8df1cb650c8206f316c263bc435490938a3a1dfcdd7a62a23",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -9427,40 +9427,10 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "e14db5e92eaca03a3b65a4557e81a3935673c9e0665efbd104d24dc1aa62d359"
+      "validated_digest": "bd297b81a0000ee611e07e3c0bb641a38a2c08126a29aa68b0e0c62fd9857b57"
     }
   },
   "candidates": [
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://apps.apple.com/us/app/finny-ai-money-manager/id6736472735?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "💼 Business, Finance & Operations",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://syncmygroup.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "💼 Business, Finance & Operations",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
-    {
-      "source_id": "github-twf-nikhila",
-      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "offer_url": "https://userjot.com/?ref=twf-bf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-      "section": "💼 Business, Finance & Operations",
-      "reason": "needs_official_2026_evidence",
-      "entry_status": "discovered",
-      "campaign_year": null,
-      "automatic_publication": false
-    },
     {
       "source_id": "github-twf-nikhila",
       "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
@@ -17493,6 +17463,37 @@
       "source_id": "offsec-learn-one",
       "discovery_url": "https://www.offsec.com/products/learn-one/",
       "offer_url": "https://trust.offsec.com/?utm_source=offsec/",
+      "section": "Pay smarter with Klarna.",
+      "page_heading": "Learn One",
+      "published_at": null,
+      "reason": "needs_official_2026_evidence",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://gracker.ai/blog/black-friday-deals?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+      "section": "🔍 SEO & AI Search Visibility",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "github-twf-nikhila",
+      "discovery_url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "offer_url": "https://www.citationrocket.com/pricing?utm_source=twf-nikhila&utm_medium=bf_list&utm_campaign=bf2026",
+      "section": "🔍 SEO & AI Search Visibility",
+      "reason": "needs_official_2026_evidence",
+      "entry_status": "discovered",
+      "campaign_year": null,
+      "automatic_publication": false
+    },
+    {
+      "source_id": "offsec-learn-one",
+      "discovery_url": "https://www.offsec.com/products/learn-one/",
+      "offer_url": "https://offsec.com/rss.xml?utm_source=offsec/",
       "section": "Pay smarter with Klarna.",
       "page_heading": "Learn One",
       "published_at": null,
