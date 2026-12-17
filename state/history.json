@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T22:38:21Z",
+  "updated_at": "2026-12-17T02:50:09Z",
   "http_cache": {
     "github-0x90n": {
       "url": "https://raw.githubusercontent.com/0x90n/Infosec-Black-Friday/master/README.md",
@@ -7234,7 +7234,7 @@
       "url": "https://www.practical-devsecops.com/black-friday-cybersecurity-certification-deals-2026/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "953527545e296571f6a6dcbc228f58c0a19450a41baf529aae98b109dae5f8ab",
+      "body_sha256": "aee4b0cc606334f8862d249361cda298d725fc0a6cbe3e3196ce17a6c0c01c44",
       "etag": null,
       "last_modified": "Wed, 16 Dec 2026 19:10:45 GMT",
       "deals": [],
@@ -7307,7 +7307,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "7aaf1850dae4d3fc138c676600a4399c9a83566d24ff5c259cfa458f2df317a9"
+      "validated_digest": "3c29fb546bfe79caca62da8b8c84a16d85153719625405d3213fc2519a8a0cc9"
     },
     "practical-devsecops-2026": {
       "url": "https://www.practical-devsecops.com/infosec-black-friday-deals-2026/",
@@ -8386,7 +8386,7 @@
       "url": "https://www.bleepingcomputer.com/offer/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "1468bf6794cf77c803770a2e7dafe5ff3264a10b0252f5749d8e0090ef4e51fe",
+      "body_sha256": "ec884e3ed90e3566ba3958cc8dc2c23c8f1c04f017ce933cb0e3b24ff937647d",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8460,7 +8460,7 @@
         {
           "source_id": "bleepingcomputer-offers",
           "discovery_url": "https://www.bleepingcomputer.com/offer/",
-          "offer_url": "https://www.wiz.io/lp/the-ctos-guide-to-ai-coding-agents?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q4_INB_FORM_CTO-Guide-to-AI-Coding-Agents&sfcid=701Vh00000mPoZ4IAK&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=CTO-Guide-AI-Agents",
+          "offer_url": "https://www.wiz.io/lp/secure-software-delivery-toolkit?utm_source=bleepingcomputer&utm_medium=display&utm_campaign=FY27Q2_INB_FORM_Secure-Software-Delivery-Toolkit&sfcid=701Vh00000eljlwIAA&utm_term=FY27Q4-bleepingcomputer-970x250-Dec&utm_content=Secure-Dev-Bundle",
           "section": "",
           "page_heading": "All Offers",
           "published_at": null,
@@ -8492,7 +8492,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "0b0de2dcc73d62dfd4a3d52ca5520faa37d4f97bd55ab041c48379aeeba06b2c"
+      "validated_digest": "76892712caf9cf53bccc6725059197b22df82309727bf138ded7e899ca97a9e7"
     },
     "ciphers-security-tracker": {
       "url": "https://cipherssecurity.com/cybersecurity-black-friday-deals/",
@@ -8720,7 +8720,7 @@
       "url": "https://www.sans.org/specials/north-america",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "fc23a3450fa51729955b0d5c53115752befff4f9dbc599a1b4d21c502febe3e1",
+      "body_sha256": "3840f3706692a9eb5829ef6cceafe0a3782138cf100ef510c8aac9fdd8f8ecea",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -8760,14 +8760,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "5e805bf7fbb16f19803e3499fbfebd7a39cae1b5caad4270a6c29c367ffbc876"
+      "validated_digest": "6da35747ff457b9d8808e8a903a971c6fe9c6465287c2cd3ec4312c2a7c12372"
     },
     "stacksocial": {
       "url": "https://www.stacksocial.com",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "1f334b9b883acda905d5c43d7ae4224d9371a8ca8a23c5c0b90dc07d01e05708",
-      "etag": "W/\"1f334b9b883acda905d5c43d7ae4224d\"",
+      "body_sha256": "657be45a4ba2214038869c61c03714df863feed27c5b1bd002348b7f43e75a30",
+      "etag": "W/\"657be45a4ba2214038869c61c03714df\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -8850,14 +8850,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "602b80c2bd7e347d6c455447d1f3f8b401a5bcc542ff6a865aea2b379aa3bcce"
+      "validated_digest": "26e43ebe48b14e02da89a8c6cbe09b9046aaf09bbdfaf9779bcbefabd3b68849"
     },
     "proton-black-friday": {
       "url": "https://proton.me/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
       "body_sha256": "5777f7ad81d6fb078652a395af6f100f08bb91f51643f2a3a5a6000cbde679b1",
-      "etag": "\"a1f7-662bfbde69dc1\"",
+      "etag": "\"a1f7-662bfbde8af14\"",
       "last_modified": "Wed, 16 Dec 2026 12:52:04 GMT",
       "deals": [],
       "candidates": [
@@ -9089,9 +9089,9 @@
       "url": "https://protonvpn.com/black-friday",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "b8ee8b8984b1eb28f1998ae939f8a88b49de44183876e21b2bb5f6401fd92e5c",
-      "etag": "\"86ab-662be9f8ac908\"",
-      "last_modified": "Wed, 16 Dec 2026 11:32:00 GMT",
+      "body_sha256": "7cb698c0f4a3c72217809cac5b746f93f030d2c639f649bbaaee73568b792b8e",
+      "etag": "\"86ac-662be9f795c6b\"",
+      "last_modified": "Wed, 16 Dec 2026 11:31:59 GMT",
       "deals": [],
       "candidates": [
         {
@@ -9184,14 +9184,14 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "8e05c09457b59bd6c9e20e27ea8e25c2bc2f582f1c0063ddef626cdd287e6597"
+      "validated_digest": "82460f98beccb0c80668e3f8fc63350f5305e9d03263a2c314b19f0397df1c0f"
     },
     "hak5-hacked-november": {
       "url": "https://shop.hak5.org/pages/hacked-november",
       "adapter": "hak5",
       "adapter_version": 8,
-      "body_sha256": "0e2d1173a243adbba38d53422ba451e2a629437c89b337f4b4b7ed58d30266e5",
-      "etag": "W/\"sfr:computation:v2:c5c7be6f6940e39b697c8a0654d20f609a6b0dec42978d0aa172bf5c326acc1a:62b1a0a3e6f38515e1ba729bee211379\"",
+      "body_sha256": "54e9c9341ac27f701d8de6efd49e0c79b1ea61425502433f38d55feeae8b4d9f",
+      "etag": "W/\"sfr:computation:v2:609189a4c58eeb360282d7b0abed22169e7d5aa4399050fc90399b1a0d8262f0:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null,
       "deals": [],
       "candidates": [
@@ -9203,7 +9203,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "e10252e6116ce99a96ecfff9924164d5a220ee1227612ba1b49a37752d16c94e"
+      "validated_digest": "0f8d8ab59dfbaca3debec6aed58e20c72fa9fe4ca3462fae7fd3d580eeb12e60"
     },
     "offsec-learn-one": {
       "url": "https://www.offsec.com/products/learn-one/",
@@ -9398,7 +9398,7 @@
       "url": "https://totalsem.com/early-black-friday-25-off-it-training-through-nov-30/",
       "adapter": "html_discovery",
       "adapter_version": 8,
-      "body_sha256": "15f896e3c94affa8df1cb650c8206f316c263bc435490938a3a1dfcdd7a62a23",
+      "body_sha256": "7f70db105f2e79268546e52fec20da744418bd1d111ea9d4488b6600dd3a9637",
       "etag": null,
       "last_modified": null,
       "deals": [],
@@ -9427,7 +9427,7 @@
         }
       ],
       "status": "discovery",
-      "validated_digest": "bd297b81a0000ee611e07e3c0bb641a38a2c08126a29aa68b0e0c62fd9857b57"
+      "validated_digest": "e14db5e92eaca03a3b65a4557e81a3935673c9e0665efbd104d24dc1aa62d359"
     }
   },
   "candidates": [
